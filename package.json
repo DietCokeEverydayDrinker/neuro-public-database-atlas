@@ -1,0 +1,14 @@
+{
+  "name": "neuro-public-database-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open publication-ecology map of 100 public databases relevant to neurology and adjacent fields.",
+  "license": "MIT",
+  "scripts": {
+    "build:metrics": "node analysis/publication_ecology_20261228/build_ecology_metrics.js",
+    "build:web": "node analysis/publication_ecology_20261228/build_visual_report.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

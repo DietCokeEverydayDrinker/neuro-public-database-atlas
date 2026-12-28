@@ -1,0 +1,1012 @@
+{
+  "generated_at_utc": "2026-12-28T14:21:18.5962437Z",
+  "source": "NCBI PubMed E-utilities ESearch",
+  "query_definition": "Exact phrase in Title/Abstract, Date - Publication windows 2016-2019, 2020-2022, 2023-2025",
+  "caveats": [
+    "Counts are database-name-visible PubMed records, not all uses or official publication totals.",
+    "PubMed indexing includes multiple publication types; this phase did not exclude reviews, corrections, comments or editorials.",
+    "One phrase was used per candidate; false positives/negatives are possible, especially for abbreviations and infrastructure names."
+  ],
+  "results": [
+    {
+      "id": "N001",
+      "term": "PPMI",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 165,
+      "pubmed_2020_2022": 256,
+      "pubmed_2023_2025": 430,
+      "pubmed_2016_2025_total": 851
+    },
+    {
+      "id": "N002",
+      "term": "National Alzheimer's Coordinating Center",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 134,
+      "pubmed_2020_2022": 201,
+      "pubmed_2023_2025": 355,
+      "pubmed_2016_2025_total": 690
+    },
+    {
+      "id": "N003",
+      "term": "ADNI",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 726,
+      "pubmed_2020_2022": 920,
+      "pubmed_2023_2025": 1399,
+      "pubmed_2016_2025_total": 3045
+    },
+    {
+      "id": "N004",
+      "term": "AMP-PD",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 5,
+      "pubmed_2023_2025": 31,
+      "pubmed_2016_2025_total": 36
+    },
+    {
+      "id": "N005",
+      "term": "Global Parkinson's Genetics Program",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 3,
+      "pubmed_2023_2025": 34,
+      "pubmed_2016_2025_total": 37
+    },
+    {
+      "id": "N006",
+      "term": "Enroll-HD",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 28,
+      "pubmed_2020_2022": 59,
+      "pubmed_2023_2025": 44,
+      "pubmed_2016_2025_total": 131
+    },
+    {
+      "id": "N007",
+      "term": "UK Biobank",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 1001,
+      "pubmed_2020_2022": 3695,
+      "pubmed_2023_2025": 9547,
+      "pubmed_2016_2025_total": 14243
+    },
+    {
+      "id": "N008",
+      "term": "All of Us Research Program",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 27,
+      "pubmed_2020_2022": 85,
+      "pubmed_2023_2025": 638,
+      "pubmed_2016_2025_total": 750
+    },
+    {
+      "id": "N009",
+      "term": "OpenNeuro",
+      "unit_type": "public_archive",
+      "pubmed_2016_2019": 6,
+      "pubmed_2020_2022": 28,
+      "pubmed_2023_2025": 59,
+      "pubmed_2016_2025_total": 93
+    },
+    {
+      "id": "N010",
+      "term": "MIMIC-IV",
+      "unit_type": "ehr_icu",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 225,
+      "pubmed_2023_2025": 2324,
+      "pubmed_2016_2025_total": 2550
+    },
+    {
+      "id": "N011",
+      "term": "eICU",
+      "unit_type": "ehr_icu",
+      "pubmed_2016_2019": 48,
+      "pubmed_2020_2022": 251,
+      "pubmed_2023_2025": 549,
+      "pubmed_2016_2025_total": 848
+    },
+    {
+      "id": "N012",
+      "term": "NHANES",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 2395,
+      "pubmed_2020_2022": 3159,
+      "pubmed_2023_2025": 11280,
+      "pubmed_2016_2025_total": 16834
+    },
+    {
+      "id": "N013",
+      "term": "CHARLS",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 182,
+      "pubmed_2020_2022": 611,
+      "pubmed_2023_2025": 2346,
+      "pubmed_2016_2025_total": 3139
+    },
+    {
+      "id": "N014",
+      "term": "Fox Insight",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 25,
+      "pubmed_2023_2025": 44,
+      "pubmed_2016_2025_total": 70
+    },
+    {
+      "id": "N015",
+      "term": "NIAGADS",
+      "unit_type": "genomics",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 1,
+      "pubmed_2023_2025": 11,
+      "pubmed_2016_2025_total": 15
+    },
+    {
+      "id": "N016",
+      "term": "AMP-AD",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 16,
+      "pubmed_2023_2025": 7,
+      "pubmed_2016_2025_total": 26
+    },
+    {
+      "id": "N017",
+      "term": "mPower",
+      "unit_type": "digital",
+      "pubmed_2016_2019": 8,
+      "pubmed_2020_2022": 9,
+      "pubmed_2023_2025": 8,
+      "pubmed_2016_2025_total": 25,
+      "original_pubmed_2016_2019": 71,
+      "original_pubmed_2020_2022": 72,
+      "original_pubmed_2023_2025": 75,
+      "original_pubmed_2016_2025_total": 218,
+      "pubmed_query_expr": "(\"mPower\"[Title/Abstract]) AND (Parkinson*[Title/Abstract] OR parkinsonism[Title/Abstract] OR parkinsonian[Title/Abstract])",
+      "correction_label": "mPower AND Parkinson/Parkinsonism context",
+      "corrected": true
+    },
+    {
+      "id": "N018",
+      "term": "OASIS-3",
+      "unit_type": "open_archive",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 31,
+      "pubmed_2023_2025": 68,
+      "pubmed_2016_2025_total": 100,
+      "original_pubmed_2016_2019": 2,
+      "original_pubmed_2020_2022": 34,
+      "original_pubmed_2023_2025": 71,
+      "original_pubmed_2016_2025_total": 107,
+      "pubmed_query_expr": "((\"OASIS-3\"[Title/Abstract] AND (Alzheimer[Title/Abstract] OR amyloid[Title/Abstract] OR cognit*[Title/Abstract] OR dementia[Title/Abstract] OR brain[Title/Abstract] OR MRI[Title/Abstract] OR PET[Title/Abstract] OR neuroimaging[Title/Abstract])) OR \"Open Access Series of Imaging Studies\"[Title/Abstract])",
+      "correction_label": "OASIS-3 AD/neuro context OR full OASIS name",
+      "corrected": true
+    },
+    {
+      "id": "N019",
+      "term": "AIBL",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 48,
+      "pubmed_2020_2022": 77,
+      "pubmed_2023_2025": 77,
+      "pubmed_2016_2025_total": 202,
+      "original_pubmed_2016_2019": 52,
+      "original_pubmed_2020_2022": 85,
+      "original_pubmed_2023_2025": 89,
+      "original_pubmed_2016_2025_total": 226,
+      "pubmed_query_expr": "(AIBL[Title/Abstract]) AND (Alzheimer[Title/Abstract] OR amyloid[Title/Abstract] OR cognit*[Title/Abstract] OR dementia[Title/Abstract])",
+      "correction_label": "AIBL AND Alzheimer/amyloid/cognitive/dementia context",
+      "corrected": true
+    },
+    {
+      "id": "N020",
+      "term": "Cam-CAN",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 77,
+      "pubmed_2020_2022": 69,
+      "pubmed_2023_2025": 102,
+      "pubmed_2016_2025_total": 248
+    },
+    {
+      "id": "N021",
+      "term": "NARCOMS",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 34,
+      "pubmed_2020_2022": 23,
+      "pubmed_2023_2025": 6,
+      "pubmed_2016_2025_total": 63
+    },
+    {
+      "id": "N022",
+      "term": "MSBase",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 28,
+      "pubmed_2020_2022": 41,
+      "pubmed_2023_2025": 64,
+      "pubmed_2016_2025_total": 133
+    },
+    {
+      "id": "N023",
+      "term": "UK MS Register",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 14,
+      "pubmed_2023_2025": 10,
+      "pubmed_2016_2025_total": 27
+    },
+    {
+      "id": "N024",
+      "term": "PRO-ACT",
+      "unit_type": "clinical_trials",
+      "pubmed_2016_2019": 25,
+      "pubmed_2020_2022": 21,
+      "pubmed_2023_2025": 27,
+      "pubmed_2016_2025_total": 73,
+      "original_pubmed_2016_2019": 28,
+      "original_pubmed_2020_2022": 23,
+      "original_pubmed_2023_2025": 30,
+      "original_pubmed_2016_2025_total": 81,
+      "pubmed_query_expr": "(\"PRO-ACT\"[Title/Abstract]) AND (ALS[Title/Abstract] OR amyotrophic[Title/Abstract] OR \"motor neuron\"[Title/Abstract])",
+      "correction_label": "PRO-ACT AND ALS/amyotrophic/motor neuron context",
+      "corrected": true
+    },
+    {
+      "id": "N025",
+      "term": "Project MinE",
+      "unit_type": "genomics",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 0,
+      "pubmed_2023_2025": 0,
+      "pubmed_2016_2025_total": 0
+    },
+    {
+      "id": "N026",
+      "term": "Answer ALS",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 4,
+      "pubmed_2023_2025": 4,
+      "pubmed_2016_2025_total": 9
+    },
+    {
+      "id": "N027",
+      "term": "Target ALS",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 2,
+      "pubmed_2020_2022": 3,
+      "pubmed_2023_2025": 6,
+      "pubmed_2016_2025_total": 11,
+      "original_pubmed_2016_2019": 2,
+      "original_pubmed_2020_2022": 4,
+      "original_pubmed_2023_2025": 7,
+      "original_pubmed_2016_2025_total": 13,
+      "pubmed_query_expr": "(\"Target ALS\"[Title/Abstract]) AND (amyotrophic[Title/Abstract] OR \"motor neuron\"[Title/Abstract] OR neurodegener*[Title/Abstract])",
+      "correction_label": "Target ALS AND amyotrophic/motor neuron/neurodegeneration context",
+      "corrected": true
+    },
+    {
+      "id": "N028",
+      "term": "FITBIR",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 5,
+      "pubmed_2023_2025": 9,
+      "pubmed_2016_2025_total": 17
+    },
+    {
+      "id": "N029",
+      "term": "CENTER-TBI",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 36,
+      "pubmed_2020_2022": 110,
+      "pubmed_2023_2025": 57,
+      "pubmed_2016_2025_total": 203
+    },
+    {
+      "id": "N030",
+      "term": "NSRR",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 11,
+      "pubmed_2020_2022": 10,
+      "pubmed_2023_2025": 11,
+      "pubmed_2016_2025_total": 32,
+      "original_pubmed_2016_2019": 26,
+      "original_pubmed_2020_2022": 12,
+      "original_pubmed_2023_2025": 22,
+      "original_pubmed_2016_2025_total": 60,
+      "pubmed_query_expr": "(\"National Sleep Research Resource\"[Title/Abstract]) OR (NSRR[Title/Abstract] AND (sleep[Title/Abstract] OR polysomnography[Title/Abstract] OR apnea[Title/Abstract] OR actigraphy[Title/Abstract]))",
+      "correction_label": "National Sleep Research Resource OR NSRR AND sleep context",
+      "corrected": true
+    },
+    {
+      "id": "N031",
+      "term": "DANDI",
+      "unit_type": "public_archive",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 2,
+      "pubmed_2023_2025": 8,
+      "pubmed_2016_2025_total": 10,
+      "original_pubmed_2016_2019": 1,
+      "original_pubmed_2020_2022": 4,
+      "original_pubmed_2023_2025": 12,
+      "original_pubmed_2016_2025_total": 17,
+      "pubmed_query_expr": "(\"DANDI Archive\"[Title/Abstract]) OR (\"Distributed Archives for Neurophysiology Data Integration\"[Title/Abstract]) OR (DANDI[Title/Abstract] AND (neurophysiolog*[Title/Abstract] OR electrophysiolog*[Title/Abstract] OR NWB[Title/Abstract] OR \"Neurodata Without Borders\"[Title/Abstract] OR neuroscience[Title/Abstract] OR brain[Title/Abstract] OR neurodata[Title/Abstract]))",
+      "correction_label": "DANDI Archive/full name OR DANDI AND neurophysiology context",
+      "corrected": true
+    },
+    {
+      "id": "N032",
+      "term": "TUH EEG",
+      "unit_type": "clinical_data",
+      "pubmed_2016_2019": 6,
+      "pubmed_2020_2022": 8,
+      "pubmed_2023_2025": 11,
+      "pubmed_2016_2025_total": 25,
+      "original_pubmed_2016_2019": 2,
+      "original_pubmed_2020_2022": 4,
+      "original_pubmed_2023_2025": 8,
+      "original_pubmed_2016_2025_total": 14,
+      "pubmed_query_expr": "(\"TUH EEG\"[Title/Abstract]) OR (\"Temple University Hospital EEG\"[Title/Abstract])",
+      "correction_label": "TUH EEG OR Temple University Hospital EEG",
+      "corrected": true
+    },
+    {
+      "id": "N033",
+      "term": "Adolescent Brain Cognitive Development",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 40,
+      "pubmed_2020_2022": 371,
+      "pubmed_2023_2025": 1023,
+      "pubmed_2016_2025_total": 1434
+    },
+    {
+      "id": "N034",
+      "term": "Human Connectome Project",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 540,
+      "pubmed_2020_2022": 774,
+      "pubmed_2023_2025": 973,
+      "pubmed_2016_2025_total": 2287
+    },
+    {
+      "id": "N035",
+      "term": "ABIDE",
+      "unit_type": "public_archive",
+      "pubmed_2016_2019": 93,
+      "pubmed_2020_2022": 137,
+      "pubmed_2023_2025": 210,
+      "pubmed_2016_2025_total": 440,
+      "original_pubmed_2016_2019": 223,
+      "original_pubmed_2020_2022": 315,
+      "original_pubmed_2023_2025": 347,
+      "original_pubmed_2016_2025_total": 885,
+      "pubmed_query_expr": "(ABIDE[Title/Abstract]) AND (autism[Title/Abstract] OR autistic[Title/Abstract] OR ASD[Title/Abstract] OR \"autism spectrum\"[Title/Abstract])",
+      "correction_label": "ABIDE AND autism/ASD context",
+      "corrected": true
+    },
+    {
+      "id": "N036",
+      "term": "SFARI",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 17,
+      "pubmed_2020_2022": 28,
+      "pubmed_2023_2025": 51,
+      "pubmed_2016_2025_total": 96
+    },
+    {
+      "id": "N037",
+      "term": "NIMH Data Archive",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 6,
+      "pubmed_2023_2025": 9,
+      "pubmed_2016_2025_total": 16
+    },
+    {
+      "id": "N038",
+      "term": "dbGaP",
+      "unit_type": "controlled_repository",
+      "pubmed_2016_2019": 64,
+      "pubmed_2020_2022": 35,
+      "pubmed_2023_2025": 33,
+      "pubmed_2016_2025_total": 132
+    },
+    {
+      "id": "N039",
+      "term": "European Genome-phenome Archive",
+      "unit_type": "controlled_repository",
+      "pubmed_2016_2019": 20,
+      "pubmed_2020_2022": 10,
+      "pubmed_2023_2025": 27,
+      "pubmed_2016_2025_total": 57
+    },
+    {
+      "id": "N040",
+      "term": "Psychiatric Genomics Consortium",
+      "unit_type": "consortium",
+      "pubmed_2016_2019": 200,
+      "pubmed_2020_2022": 134,
+      "pubmed_2023_2025": 223,
+      "pubmed_2016_2025_total": 557
+    },
+    {
+      "id": "N041",
+      "term": "DPUK",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 4,
+      "pubmed_2023_2025": 7,
+      "pubmed_2016_2025_total": 12
+    },
+    {
+      "id": "N042",
+      "term": "Health and Retirement Study",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 880,
+      "pubmed_2020_2022": 1099,
+      "pubmed_2023_2025": 1507,
+      "pubmed_2016_2025_total": 3486
+    },
+    {
+      "id": "N043",
+      "term": "Survey of Health, Ageing and Retirement in Europe",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 265,
+      "pubmed_2020_2022": 301,
+      "pubmed_2023_2025": 411,
+      "pubmed_2016_2025_total": 977
+    },
+    {
+      "id": "N044",
+      "term": "English Longitudinal Study of Ageing",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 334,
+      "pubmed_2020_2022": 277,
+      "pubmed_2023_2025": 448,
+      "pubmed_2016_2025_total": 1059
+    },
+    {
+      "id": "N045",
+      "term": "Longitudinal Aging Study in India",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 4,
+      "pubmed_2020_2022": 56,
+      "pubmed_2023_2025": 149,
+      "pubmed_2016_2025_total": 209
+    },
+    {
+      "id": "N046",
+      "term": "Mexican Health and Aging Study",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 60,
+      "pubmed_2020_2022": 75,
+      "pubmed_2023_2025": 102,
+      "pubmed_2016_2025_total": 237
+    },
+    {
+      "id": "N047",
+      "term": "Gateway to Global Aging Data",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 0,
+      "pubmed_2023_2025": 0,
+      "pubmed_2016_2025_total": 0
+    },
+    {
+      "id": "N048",
+      "term": "China Health and Nutrition Survey",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 255,
+      "pubmed_2020_2022": 424,
+      "pubmed_2023_2025": 361,
+      "pubmed_2016_2025_total": 1040
+    },
+    {
+      "id": "N049",
+      "term": "Study on Global AGEing and Adult Health",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 0,
+      "pubmed_2023_2025": 0,
+      "pubmed_2016_2025_total": 0
+    },
+    {
+      "id": "N050",
+      "term": "BRFSS",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 382,
+      "pubmed_2020_2022": 408,
+      "pubmed_2023_2025": 484,
+      "pubmed_2016_2025_total": 1274
+    },
+    {
+      "id": "N051",
+      "term": "Medical Expenditure Panel Survey",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 607,
+      "pubmed_2020_2022": 495,
+      "pubmed_2023_2025": 448,
+      "pubmed_2016_2025_total": 1550
+    },
+    {
+      "id": "N052",
+      "term": "National Health Interview Survey",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 1106,
+      "pubmed_2020_2022": 991,
+      "pubmed_2023_2025": 1177,
+      "pubmed_2016_2025_total": 3274
+    },
+    {
+      "id": "N053",
+      "term": "National Survey of Children's Health",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 262,
+      "pubmed_2020_2022": 358,
+      "pubmed_2023_2025": 480,
+      "pubmed_2016_2025_total": 1100
+    },
+    {
+      "id": "N054",
+      "term": "Add Health",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 274,
+      "pubmed_2020_2022": 177,
+      "pubmed_2023_2025": 192,
+      "pubmed_2016_2025_total": 643,
+      "original_pubmed_2016_2019": 297,
+      "original_pubmed_2020_2022": 189,
+      "original_pubmed_2023_2025": 209,
+      "original_pubmed_2016_2025_total": 695,
+      "pubmed_query_expr": "(\"Add Health\"[Title/Abstract]) AND (adolescen*[Title/Abstract] OR longitudinal[Title/Abstract] OR cohort[Title/Abstract] OR wave*[Title/Abstract])",
+      "correction_label": "Add Health AND adolescent/longitudinal/cohort/wave context",
+      "corrected": true
+    },
+    {
+      "id": "N055",
+      "term": "Global Burden of Disease",
+      "unit_type": "aggregate",
+      "pubmed_2016_2019": 1214,
+      "pubmed_2020_2022": 2069,
+      "pubmed_2023_2025": 5742,
+      "pubmed_2016_2025_total": 9025
+    },
+    {
+      "id": "N056",
+      "term": "CDC WONDER",
+      "unit_type": "aggregate",
+      "pubmed_2016_2019": 47,
+      "pubmed_2020_2022": 77,
+      "pubmed_2023_2025": 638,
+      "pubmed_2016_2025_total": 762
+    },
+    {
+      "id": "N057",
+      "term": "Medicare claims",
+      "unit_type": "claims_proxy",
+      "pubmed_2016_2019": 1013,
+      "pubmed_2020_2022": 909,
+      "pubmed_2023_2025": 926,
+      "pubmed_2016_2025_total": 2848
+    },
+    {
+      "id": "N058",
+      "term": "National Inpatient Sample",
+      "unit_type": "claims",
+      "pubmed_2016_2019": 1358,
+      "pubmed_2020_2022": 2245,
+      "pubmed_2023_2025": 2541,
+      "pubmed_2016_2025_total": 6144
+    },
+    {
+      "id": "N059",
+      "term": "CPRD",
+      "unit_type": "ehr_claims",
+      "pubmed_2016_2019": 362,
+      "pubmed_2020_2022": 289,
+      "pubmed_2023_2025": 334,
+      "pubmed_2016_2025_total": 985
+    },
+    {
+      "id": "N060",
+      "term": "SAIL Databank",
+      "unit_type": "ehr_claims",
+      "pubmed_2016_2019": 22,
+      "pubmed_2020_2022": 66,
+      "pubmed_2023_2025": 61,
+      "pubmed_2016_2025_total": 149
+    },
+    {
+      "id": "N061",
+      "term": "ICES Ontario",
+      "unit_type": "ehr_claims",
+      "pubmed_2016_2019": 1,
+      "pubmed_2020_2022": 3,
+      "pubmed_2023_2025": 2,
+      "pubmed_2016_2025_total": 6
+    },
+    {
+      "id": "N062",
+      "term": "Manitoba Centre for Health Policy",
+      "unit_type": "ehr_claims",
+      "pubmed_2016_2019": 32,
+      "pubmed_2020_2022": 19,
+      "pubmed_2023_2025": 18,
+      "pubmed_2016_2025_total": 69
+    },
+    {
+      "id": "N063",
+      "term": "Population Data BC",
+      "unit_type": "ehr_claims",
+      "pubmed_2016_2019": 6,
+      "pubmed_2020_2022": 8,
+      "pubmed_2023_2025": 12,
+      "pubmed_2016_2025_total": 26
+    },
+    {
+      "id": "N064",
+      "term": "Findata",
+      "unit_type": "infrastructure",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 0,
+      "pubmed_2023_2025": 1,
+      "pubmed_2016_2025_total": 1
+    },
+    {
+      "id": "N065",
+      "term": "Danish Health Data Authority",
+      "unit_type": "infrastructure",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 9,
+      "pubmed_2023_2025": 11,
+      "pubmed_2016_2025_total": 23
+    },
+    {
+      "id": "N066",
+      "term": "Swedish Research Council",
+      "unit_type": "infrastructure_proxy",
+      "pubmed_2016_2019": 69,
+      "pubmed_2020_2022": 105,
+      "pubmed_2023_2025": 148,
+      "pubmed_2016_2025_total": 322
+    },
+    {
+      "id": "N067",
+      "term": "National Database of Health Insurance Claims",
+      "unit_type": "claims",
+      "pubmed_2016_2019": 22,
+      "pubmed_2020_2022": 101,
+      "pubmed_2023_2025": 159,
+      "pubmed_2016_2025_total": 282
+    },
+    {
+      "id": "N068",
+      "term": "PCORnet",
+      "unit_type": "network",
+      "pubmed_2016_2019": 50,
+      "pubmed_2020_2022": 62,
+      "pubmed_2023_2025": 74,
+      "pubmed_2016_2025_total": 186
+    },
+    {
+      "id": "N069",
+      "term": "N3C",
+      "unit_type": "ehr_enclave",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 73,
+      "pubmed_2023_2025": 168,
+      "pubmed_2016_2025_total": 241,
+      "original_pubmed_2016_2019": 10,
+      "original_pubmed_2020_2022": 77,
+      "original_pubmed_2023_2025": 146,
+      "original_pubmed_2016_2025_total": 233,
+      "pubmed_query_expr": "(N3C[Title/Abstract] OR \"National COVID Cohort Collaborative\"[Title/Abstract]) AND (COVID[Title/Abstract] OR \"SARS-CoV-2\"[Title/Abstract] OR \"National COVID Cohort Collaborative\"[Title/Abstract])",
+      "correction_label": "N3C/National COVID Cohort Collaborative AND COVID context",
+      "corrected": true
+    },
+    {
+      "id": "N070",
+      "term": "TriNetX",
+      "unit_type": "commercial_network",
+      "pubmed_2016_2019": 3,
+      "pubmed_2020_2022": 228,
+      "pubmed_2023_2025": 2387,
+      "pubmed_2016_2025_total": 2618
+    },
+    {
+      "id": "N071",
+      "term": "MarketScan",
+      "unit_type": "commercial_claims",
+      "pubmed_2016_2019": 1246,
+      "pubmed_2020_2022": 1457,
+      "pubmed_2023_2025": 1271,
+      "pubmed_2016_2025_total": 3974
+    },
+    {
+      "id": "N072",
+      "term": "OHDSI",
+      "unit_type": "methods_network",
+      "pubmed_2016_2019": 32,
+      "pubmed_2020_2022": 55,
+      "pubmed_2023_2025": 80,
+      "pubmed_2016_2025_total": 167
+    },
+    {
+      "id": "N073",
+      "term": "BioLINCC",
+      "unit_type": "platform",
+      "pubmed_2016_2019": 8,
+      "pubmed_2020_2022": 5,
+      "pubmed_2023_2025": 7,
+      "pubmed_2016_2025_total": 20
+    },
+    {
+      "id": "N074",
+      "term": "Framingham Heart Study",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 472,
+      "pubmed_2020_2022": 421,
+      "pubmed_2023_2025": 422,
+      "pubmed_2016_2025_total": 1315
+    },
+    {
+      "id": "N075",
+      "term": "Atherosclerosis Risk in Communities",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 591,
+      "pubmed_2020_2022": 483,
+      "pubmed_2023_2025": 554,
+      "pubmed_2016_2025_total": 1628
+    },
+    {
+      "id": "N076",
+      "term": "Cardiovascular Health Study",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 257,
+      "pubmed_2020_2022": 211,
+      "pubmed_2023_2025": 177,
+      "pubmed_2016_2025_total": 645,
+      "original_pubmed_2016_2019": 322,
+      "original_pubmed_2020_2022": 280,
+      "original_pubmed_2023_2025": 282,
+      "original_pubmed_2016_2025_total": 884,
+      "pubmed_query_expr": "(\"Cardiovascular Health Study\"[Title/Abstract]) NOT (criteria[Title/Abstract] OR \"Japanese version\"[Title/Abstract] OR \"INA-FRAIL\"[Title/Abstract])",
+      "correction_label": "Cardiovascular Health Study NOT frailty criteria/Japanese version/INA-FRAIL",
+      "corrected": true
+    },
+    {
+      "id": "N077",
+      "term": "Multi-Ethnic Study of Atherosclerosis",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 583,
+      "pubmed_2020_2022": 427,
+      "pubmed_2023_2025": 534,
+      "pubmed_2016_2025_total": 1544
+    },
+    {
+      "id": "N078",
+      "term": "China Kadoorie Biobank",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 126,
+      "pubmed_2020_2022": 164,
+      "pubmed_2023_2025": 205,
+      "pubmed_2016_2025_total": 495
+    },
+    {
+      "id": "N079",
+      "term": "FinnGen",
+      "unit_type": "genomics",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 242,
+      "pubmed_2023_2025": 2520,
+      "pubmed_2016_2025_total": 2762
+    },
+    {
+      "id": "N080",
+      "term": "Million Veteran Program",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 31,
+      "pubmed_2020_2022": 115,
+      "pubmed_2023_2025": 241,
+      "pubmed_2016_2025_total": 387
+    },
+    {
+      "id": "N081",
+      "term": "BioBank Japan",
+      "unit_type": "biobank",
+      "pubmed_2016_2019": 26,
+      "pubmed_2020_2022": 90,
+      "pubmed_2023_2025": 165,
+      "pubmed_2016_2025_total": 281
+    },
+    {
+      "id": "N082",
+      "term": "Estonian Biobank",
+      "unit_type": "biobank",
+      "pubmed_2016_2019": 15,
+      "pubmed_2020_2022": 24,
+      "pubmed_2023_2025": 71,
+      "pubmed_2016_2025_total": 110
+    },
+    {
+      "id": "N083",
+      "term": "German National Cohort",
+      "unit_type": "biobank",
+      "pubmed_2016_2019": 18,
+      "pubmed_2020_2022": 47,
+      "pubmed_2023_2025": 73,
+      "pubmed_2016_2025_total": 138
+    },
+    {
+      "id": "N084",
+      "term": "European Prospective Investigation into Cancer and Nutrition",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 283,
+      "pubmed_2020_2022": 209,
+      "pubmed_2023_2025": 153,
+      "pubmed_2016_2025_total": 645
+    },
+    {
+      "id": "N085",
+      "term": "AmsterdamUMCdb",
+      "unit_type": "ehr_icu",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 8,
+      "pubmed_2023_2025": 29,
+      "pubmed_2016_2025_total": 37
+    },
+    {
+      "id": "N086",
+      "term": "HiRID",
+      "unit_type": "ehr_icu",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 1,
+      "pubmed_2023_2025": 11,
+      "pubmed_2016_2025_total": 12
+    },
+    {
+      "id": "N087",
+      "term": "Virtual International Stroke Trials Archive",
+      "unit_type": "clinical_trials",
+      "pubmed_2016_2019": 32,
+      "pubmed_2020_2022": 18,
+      "pubmed_2023_2025": 15,
+      "pubmed_2016_2025_total": 65
+    },
+    {
+      "id": "N088",
+      "term": "SITS International",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 14,
+      "pubmed_2020_2022": 8,
+      "pubmed_2023_2025": 6,
+      "pubmed_2016_2025_total": 28
+    },
+    {
+      "id": "N089",
+      "term": "Get With The Guidelines",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 106,
+      "pubmed_2020_2022": 65,
+      "pubmed_2023_2025": 87,
+      "pubmed_2016_2025_total": 258,
+      "original_pubmed_2016_2019": 281,
+      "original_pubmed_2020_2022": 191,
+      "original_pubmed_2023_2025": 194,
+      "original_pubmed_2016_2025_total": 666,
+      "pubmed_query_expr": "(\"Get With The Guidelines\"[Title/Abstract]) AND (stroke[Title/Abstract] OR cerebrovascular[Title/Abstract] OR \"intracerebral hemorrhage\"[Title/Abstract] OR \"subarachnoid hemorrhage\"[Title/Abstract])",
+      "correction_label": "Get With The Guidelines AND stroke/cerebrovascular context",
+      "corrected": true
+    },
+    {
+      "id": "N090",
+      "term": "SEER-Medicare",
+      "unit_type": "linked_claims",
+      "pubmed_2016_2019": 511,
+      "pubmed_2020_2022": 369,
+      "pubmed_2023_2025": 349,
+      "pubmed_2016_2025_total": 1229
+    },
+    {
+      "id": "N091",
+      "term": "National Cancer Database",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 1630,
+      "pubmed_2020_2022": 2107,
+      "pubmed_2023_2025": 1861,
+      "pubmed_2016_2025_total": 5598
+    },
+    {
+      "id": "N092",
+      "term": "TCGA",
+      "unit_type": "genomics",
+      "pubmed_2016_2019": 6014,
+      "pubmed_2020_2022": 16073,
+      "pubmed_2023_2025": 15982,
+      "pubmed_2016_2025_total": 38069
+    },
+    {
+      "id": "N093",
+      "term": "Sentinel Stroke National Audit Programme",
+      "unit_type": "registry",
+      "pubmed_2016_2019": 0,
+      "pubmed_2020_2022": 0,
+      "pubmed_2023_2025": 0,
+      "pubmed_2016_2025_total": 0
+    },
+    {
+      "id": "N094",
+      "term": "National Health Insurance Service",
+      "unit_type": "claims",
+      "pubmed_2016_2019": 678,
+      "pubmed_2020_2022": 1416,
+      "pubmed_2023_2025": 1758,
+      "pubmed_2016_2025_total": 3852
+    },
+    {
+      "id": "N095",
+      "term": "National Health Insurance Research Database",
+      "unit_type": "claims",
+      "pubmed_2016_2019": 1885,
+      "pubmed_2020_2022": 1492,
+      "pubmed_2023_2025": 1027,
+      "pubmed_2016_2025_total": 4404
+    },
+    {
+      "id": "N096",
+      "term": "Chinese Longitudinal Healthy Longevity Survey",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 104,
+      "pubmed_2020_2022": 336,
+      "pubmed_2023_2025": 603,
+      "pubmed_2016_2025_total": 1043
+    },
+    {
+      "id": "N097",
+      "term": "China Family Panel Studies",
+      "unit_type": "survey",
+      "pubmed_2016_2019": 43,
+      "pubmed_2020_2022": 231,
+      "pubmed_2023_2025": 443,
+      "pubmed_2016_2025_total": 717
+    },
+    {
+      "id": "N098",
+      "term": "Corporate Data Warehouse",
+      "unit_type": "ehr",
+      "pubmed_2016_2019": 102,
+      "pubmed_2020_2022": 158,
+      "pubmed_2023_2025": 232,
+      "pubmed_2016_2025_total": 492,
+      "original_pubmed_2016_2019": 114,
+      "original_pubmed_2020_2022": 164,
+      "original_pubmed_2023_2025": 237,
+      "original_pubmed_2016_2025_total": 515,
+      "pubmed_query_expr": "(\"Corporate Data Warehouse\"[Title/Abstract]) AND (veteran*[Title/Abstract] OR VA[Title/Abstract] OR \"Veterans Affairs\"[Title/Abstract] OR \"Veterans Health Administration\"[Title/Abstract])",
+      "correction_label": "Corporate Data Warehouse AND VA/veteran context",
+      "corrected": true
+    },
+    {
+      "id": "N099",
+      "term": "QResearch",
+      "unit_type": "ehr",
+      "pubmed_2016_2019": 18,
+      "pubmed_2020_2022": 36,
+      "pubmed_2023_2025": 42,
+      "pubmed_2016_2025_total": 96
+    },
+    {
+      "id": "N100",
+      "term": "Women's Health Initiative",
+      "unit_type": "direct_cohort",
+      "pubmed_2016_2019": 606,
+      "pubmed_2020_2022": 437,
+      "pubmed_2023_2025": 370,
+      "pubmed_2016_2025_total": 1413
+    }
+  ],
+  "corrections_applied_at_utc": "2026-12-28T14:36:42.688Z",
+  "correction_note": "For IDs with corrected=true, window counts come from context-qualified queries in corrections_20261228.json. Original exact-phrase counts are preserved in original_pubmed_* fields."
+}

@@ -1,0 +1,76 @@
+{
+  "version": "2026-12-28-context-corrections-v1",
+  "note": "Context-qualified queries for acronyms or generic names that produced clear false positives in the first exact-phrase pass. Original counts remain in pubmed_counts_2016_2025.json fields that are overwritten only after this correction run; git-free audit trail is in this file and in the analysis log.",
+  "corrections": {
+    "N017": {
+      "label": "mPower AND Parkinson/Parkinsonism context",
+      "epmc_expr": "(TITLE_ABS:\"mPower\") AND (TITLE_ABS:Parkinson* OR TITLE_ABS:parkinsonism OR TITLE_ABS:parkinsonian)",
+      "pubmed_expr": "(\"mPower\"[Title/Abstract]) AND (Parkinson*[Title/Abstract] OR parkinsonism[Title/Abstract] OR parkinsonian[Title/Abstract])"
+    },
+    "N018": {
+      "label": "OASIS-3 AD/neuro context OR full OASIS name",
+      "epmc_expr": "((TITLE_ABS:\"OASIS-3\") AND (TITLE_ABS:Alzheimer OR TITLE_ABS:amyloid OR TITLE_ABS:cognit OR TITLE_ABS:dementia OR TITLE_ABS:brain OR TITLE_ABS:MRI OR TITLE_ABS:PET OR TITLE_ABS:neuroimaging)) OR (TITLE_ABS:\"Open Access Series of Imaging Studies\")",
+      "pubmed_expr": "((\"OASIS-3\"[Title/Abstract] AND (Alzheimer[Title/Abstract] OR amyloid[Title/Abstract] OR cognit*[Title/Abstract] OR dementia[Title/Abstract] OR brain[Title/Abstract] OR MRI[Title/Abstract] OR PET[Title/Abstract] OR neuroimaging[Title/Abstract])) OR \"Open Access Series of Imaging Studies\"[Title/Abstract])"
+    },
+    "N019": {
+      "label": "AIBL AND Alzheimer/amyloid/cognitive/dementia context",
+      "epmc_expr": "(TITLE_ABS:AIBL) AND (TITLE_ABS:Alzheimer OR TITLE_ABS:amyloid OR TITLE_ABS:cognit OR TITLE_ABS:dementia)",
+      "pubmed_expr": "(AIBL[Title/Abstract]) AND (Alzheimer[Title/Abstract] OR amyloid[Title/Abstract] OR cognit*[Title/Abstract] OR dementia[Title/Abstract])"
+    },
+    "N024": {
+      "label": "PRO-ACT AND ALS/amyotrophic/motor neuron context",
+      "epmc_expr": "(TITLE_ABS:\"PRO-ACT\") AND (TITLE_ABS:ALS OR TITLE_ABS:amyotrophic OR TITLE_ABS:\"motor neuron\")",
+      "pubmed_expr": "(\"PRO-ACT\"[Title/Abstract]) AND (ALS[Title/Abstract] OR amyotrophic[Title/Abstract] OR \"motor neuron\"[Title/Abstract])"
+    },
+    "N027": {
+      "label": "Target ALS AND amyotrophic/motor neuron/neurodegeneration context",
+      "epmc_expr": "(TITLE_ABS:\"Target ALS\") AND (TITLE_ABS:amyotrophic OR TITLE_ABS:\"motor neuron\" OR TITLE_ABS:neurodegener*)",
+      "pubmed_expr": "(\"Target ALS\"[Title/Abstract]) AND (amyotrophic[Title/Abstract] OR \"motor neuron\"[Title/Abstract] OR neurodegener*[Title/Abstract])"
+    },
+    "N030": {
+      "label": "National Sleep Research Resource OR NSRR AND sleep context",
+      "epmc_expr": "(TITLE_ABS:\"National Sleep Research Resource\") OR ((TITLE_ABS:NSRR) AND (TITLE_ABS:sleep OR TITLE_ABS:polysomnography OR TITLE_ABS:apnea OR TITLE_ABS:actigraphy))",
+      "pubmed_expr": "(\"National Sleep Research Resource\"[Title/Abstract]) OR (NSRR[Title/Abstract] AND (sleep[Title/Abstract] OR polysomnography[Title/Abstract] OR apnea[Title/Abstract] OR actigraphy[Title/Abstract]))"
+    },
+    "N031": {
+      "label": "DANDI Archive/full name OR DANDI AND neurophysiology context",
+      "epmc_expr": "(TITLE_ABS:\"DANDI Archive\") OR (TITLE_ABS:\"Distributed Archives for Neurophysiology Data Integration\") OR ((TITLE_ABS:DANDI) AND (TITLE_ABS:neurophysiolog* OR TITLE_ABS:electrophysiolog* OR TITLE_ABS:NWB OR TITLE_ABS:\"Neurodata Without Borders\" OR TITLE_ABS:neuroscience OR TITLE_ABS:brain OR TITLE_ABS:neurodata))",
+      "pubmed_expr": "(\"DANDI Archive\"[Title/Abstract]) OR (\"Distributed Archives for Neurophysiology Data Integration\"[Title/Abstract]) OR (DANDI[Title/Abstract] AND (neurophysiolog*[Title/Abstract] OR electrophysiolog*[Title/Abstract] OR NWB[Title/Abstract] OR \"Neurodata Without Borders\"[Title/Abstract] OR neuroscience[Title/Abstract] OR brain[Title/Abstract] OR neurodata[Title/Abstract]))"
+    },
+    "N032": {
+      "label": "TUH EEG OR Temple University Hospital EEG",
+      "epmc_expr": "(TITLE_ABS:\"TUH EEG\") OR (TITLE_ABS:\"Temple University Hospital EEG\")",
+      "pubmed_expr": "(\"TUH EEG\"[Title/Abstract]) OR (\"Temple University Hospital EEG\"[Title/Abstract])"
+    },
+    "N035": {
+      "label": "ABIDE AND autism/ASD context",
+      "epmc_expr": "(TITLE_ABS:ABIDE) AND (TITLE_ABS:autism OR TITLE_ABS:autistic OR TITLE_ABS:ASD OR TITLE_ABS:\"autism spectrum\")",
+      "pubmed_expr": "(ABIDE[Title/Abstract]) AND (autism[Title/Abstract] OR autistic[Title/Abstract] OR ASD[Title/Abstract] OR \"autism spectrum\"[Title/Abstract])"
+    },
+    "N054": {
+      "label": "Add Health AND adolescent/longitudinal/cohort/wave context",
+      "epmc_expr": "(TITLE_ABS:\"Add Health\") AND (TITLE_ABS:adolescen* OR TITLE_ABS:longitudinal OR TITLE_ABS:cohort OR TITLE_ABS:wave*)",
+      "pubmed_expr": "(\"Add Health\"[Title/Abstract]) AND (adolescen*[Title/Abstract] OR longitudinal[Title/Abstract] OR cohort[Title/Abstract] OR wave*[Title/Abstract])"
+    },
+    "N069": {
+      "label": "N3C/National COVID Cohort Collaborative AND COVID context",
+      "epmc_expr": "(TITLE_ABS:N3C OR TITLE_ABS:\"National COVID Cohort Collaborative\") AND (TITLE_ABS:COVID OR TITLE_ABS:\"SARS-CoV-2\" OR TITLE_ABS:\"National COVID Cohort Collaborative\")",
+      "pubmed_expr": "(N3C[Title/Abstract] OR \"National COVID Cohort Collaborative\"[Title/Abstract]) AND (COVID[Title/Abstract] OR \"SARS-CoV-2\"[Title/Abstract] OR \"National COVID Cohort Collaborative\"[Title/Abstract])"
+    },
+    "N076": {
+      "label": "Cardiovascular Health Study NOT frailty criteria/Japanese version/INA-FRAIL",
+      "epmc_expr": "(TITLE_ABS:\"Cardiovascular Health Study\") AND NOT (TITLE_ABS:criteria OR TITLE_ABS:\"Japanese version\" OR TITLE_ABS:\"INA-FRAIL\")",
+      "pubmed_expr": "(\"Cardiovascular Health Study\"[Title/Abstract]) NOT (criteria[Title/Abstract] OR \"Japanese version\"[Title/Abstract] OR \"INA-FRAIL\"[Title/Abstract])"
+    },
+    "N089": {
+      "label": "Get With The Guidelines AND stroke/cerebrovascular context",
+      "epmc_expr": "(TITLE_ABS:\"Get With The Guidelines\") AND (TITLE_ABS:stroke OR TITLE_ABS:cerebrovascular OR TITLE_ABS:\"intracerebral hemorrhage\" OR TITLE_ABS:\"subarachnoid hemorrhage\")",
+      "pubmed_expr": "(\"Get With The Guidelines\"[Title/Abstract]) AND (stroke[Title/Abstract] OR cerebrovascular[Title/Abstract] OR \"intracerebral hemorrhage\"[Title/Abstract] OR \"subarachnoid hemorrhage\"[Title/Abstract])"
+    },
+    "N098": {
+      "label": "Corporate Data Warehouse AND VA/veteran context",
+      "epmc_expr": "(TITLE_ABS:\"Corporate Data Warehouse\") AND (TITLE_ABS:veteran* OR TITLE_ABS:VA OR TITLE_ABS:\"Veterans Affairs\" OR TITLE_ABS:\"Veterans Health Administration\")",
+      "pubmed_expr": "(\"Corporate Data Warehouse\"[Title/Abstract]) AND (veteran*[Title/Abstract] OR VA[Title/Abstract] OR \"Veterans Affairs\"[Title/Abstract] OR \"Veterans Health Administration\"[Title/Abstract])"
+    }
+  }
+}

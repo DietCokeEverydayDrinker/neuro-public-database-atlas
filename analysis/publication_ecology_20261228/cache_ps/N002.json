@@ -1,0 +1,21 @@
+{
+  "id": "N002",
+  "term": "National Alzheimer's Coordinating Center",
+  "unit_type": "direct_cohort",
+  "openalex_work_count": 959,
+  "years": {
+    "2025": 237,
+    "2024": 135,
+    "2023": 93,
+    "2018": 83,
+    "2022": 79,
+    "2021": 73,
+    "2019": 70,
+    "2017": 67,
+    "2020": 62,
+    "2016": 60
+  },
+  "top_sources": [],
+  "source_group_count": null,
+  "top200_article_coverage": null
+}

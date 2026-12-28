@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-28T14:24:58.7220787Z",
+  "source": "NCBI PubMed E-utilities ESearch",
+  "note": "Alias/expanded queries used only for cross-checking low-visibility candidates; not all aliases are equivalent denominators.",
+  "results": [
+    {
+      "id": "N025",
+      "label": "Project MinE[Corporate Author]",
+      "query": "\"Project MinE\"[Corporate Author]",
+      "2016_2019": 9,
+      "2020_2022": 11,
+      "2023_2025": 16,
+      "total": 36
+    },
+    {
+      "id": "N047",
+      "label": "Gateway to Global Aging[Title/Abstract]",
+      "query": "\"Gateway to Global Aging\"[Title/Abstract]",
+      "2016_2019": 4,
+      "2020_2022": 9,
+      "2023_2025": 6,
+      "total": 19
+    },
+    {
+      "id": "N049",
+      "label": "WHO SAGE[Title/Abstract]",
+      "query": "\"WHO SAGE\"[Title/Abstract]",
+      "2016_2019": 35,
+      "2020_2022": 57,
+      "2023_2025": 34,
+      "total": 126
+    },
+    {
+      "id": "N093",
+      "label": "SSNAP[Title/Abstract]",
+      "query": "SSNAP[Title/Abstract]",
+      "2016_2019": 12,
+      "2020_2022": 8,
+      "2023_2025": 8,
+      "total": 28
+    },
+    {
+      "id": "N061",
+      "label": "Institute for Clinical Evaluative Sciences[Title/Abstract]",
+      "query": "\"Institute for Clinical Evaluative Sciences\"[Title/Abstract]",
+      "2016_2019": 50,
+      "2020_2022": 30,
+      "2023_2025": 31,
+      "total": 111
+    },
+    {
+      "id": "N061",
+      "label": "ICES[Title/Abstract] AND Ontario[Title/Abstract]",
+      "query": "ICES[Title/Abstract] AND Ontario[Title/Abstract]",
+      "2016_2019": 30,
+      "2020_2022": 96,
+      "2023_2025": 105,
+      "total": 231
+    },
+    {
+      "id": "N066",
+      "label": "Swedish Patient Register[Title/Abstract]",
+      "query": "\"Swedish Patient Register\"[Title/Abstract]",
+      "2016_2019": 66,
+      "2020_2022": 34,
+      "2023_2025": 33,
+      "total": 133
+    },
+    {
+      "id": "N065",
+      "label": "Danish National Patient Register[Title/Abstract]",
+      "query": "\"Danish National Patient Register\"[Title/Abstract]",
+      "2016_2019": 148,
+      "2020_2022": 121,
+      "2023_2025": 123,
+      "total": 392
+    },
+    {
+      "id": "N032",
+      "label": "Temple University Hospital[Title/Abstract] AND EEG[Title/Abstract]",
+      "query": "\"Temple University Hospital\"[Title/Abstract] AND EEG[Title/Abstract]",
+      "2016_2019": 7,
+      "2020_2022": 15,
+      "2023_2025": 24,
+      "total": 46
+    },
+    {
+      "id": "N041",
+      "label": "Dementias Platform UK[Title/Abstract]",
+      "query": "\"Dementias Platform UK\"[Title/Abstract]",
+      "2016_2019": 4,
+      "2020_2022": 5,
+      "2023_2025": 7,
+      "total": 16
+    },
+    {
+      "id": "N016",
+      "label": "Accelerating Medicines Partnership[Title/Abstract] AND Alzheimer[Title/Abstract]",
+      "query": "\"Accelerating Medicines Partnership\"[Title/Abstract] AND Alzheimer[Title/Abstract]",
+      "2016_2019": 2,
+      "2020_2022": 12,
+      "2023_2025": 7,
+      "total": 21
+    }
+  ]
+}

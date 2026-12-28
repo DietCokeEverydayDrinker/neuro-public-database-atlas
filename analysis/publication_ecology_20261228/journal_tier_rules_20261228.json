@@ -1,0 +1,47 @@
+{
+  "version": "2026-12-28-editorial-v1",
+  "note": "Editorial journal-tier rules for breadth mapping. Not official JCR quartiles or impact factors. T4 is the default for broad-access, general, and unmapped journals.",
+  "tiers": {
+    "T1_top": [
+      "Nature", "Science", "Cell", "N Engl J Med", "Lancet", "JAMA", "BMJ", "Ann Intern Med",
+      "Nat Med", "Nat Genet", "Nat Neurosci", "Nat Aging", "Nat Hum Behav", "Nat Methods", "Nat Biotechnol", "Nat Cell Biol",
+      "Cancer Cell", "Neuron", "Immunity", "Lancet Neurol", "Lancet Psychiatry", "Lancet Public Health", "Lancet Glob Health", "Lancet Digit Health",
+      "JAMA Neurol", "JAMA Psychiatry", "JAMA Oncol", "JAMA Cardiol", "JAMA Intern Med",
+      "Circulation", "Eur Heart J", "J Am Coll Cardiol", "J Clin Oncol", "Acta Neuropathol"
+    ],
+    "T2_subflagship": [
+      "Nat Commun", "Sci Adv", "Sci Transl Med", "Med", "Cell Rep Med", "Nat Metab", "Nat Cardiovasc Res", "Nat Mental Health", "Cancer Discov", "Nat Cancer",
+      "Elife", "Proc Natl Acad Sci U S A", "EBioMedicine", "EClinicalMedicine", "PLoS Med", "BMC Med",
+      "Genome Med", "Genome Biol", "Am J Hum Genet", "Diabetes Care", "Diabetologia",
+      "Alzheimers Dement", "Brain", "Ann Neurol", "Mov Disord", "Stroke", "Neurology", "J Neurol Neurosurg Psychiatry", "Epilepsia", "Sleep",
+      "Brain Commun", "Alzheimers Res Ther", "NPJ Parkinsons Dis", "Mol Psychiatry", "Biol Psychiatry", "Am J Psychiatry", "Neuroimage",
+      "Lancet Healthy Longev", "Lancet Reg Health Eur", "Lancet Reg Health West Pac", "Lancet Reg Health Am", "Lancet Reg Health Southeast Asia",
+      "JAMA Netw Open", "JAMA Surg", "JAMA Pediatr", "JAMA Health Forum", "J Natl Cancer Inst",
+      "Crit Care", "Intensive Care Med", "Crit Care Med", "Am J Respir Crit Care Med", "Chest", "Resuscitation",
+      "NPJ Digit Med", "Lancet Digit Health", "Med Image Anal", "IEEE Trans Med Imaging", "Sci Data",
+      "JACC Heart Fail", "JACC Adv", "Circ Cardiovasc Qual Outcomes", "Eur Heart J Qual Care Clin Outcomes"
+    ],
+    "T3_strong_specialty": [
+      "J Alzheimers Dis", "Parkinsonism Relat Disord", "J Parkinsons Dis", "Neurobiol Aging", "Brain Behav",
+      "Eur J Neurol", "J Neurol", "J Neurol Sci", "J Clin Neurosci", "Neurol Sci", "Clin Neurol Neurosurg",
+      "Neurosurgery", "J Neurosurg", "J Neurotrauma", "J Neurooncol", "Neurooncol Pract", "Neurooncol Adv",
+      "Ann Clin Transl Neurol", "Int J Stroke", "Eur Stroke J", "Stroke Vasc Neurol", "J Stroke Cerebrovasc Dis",
+      "Epilepsy Behav", "Epilepsy Res", "Sleep Med", "J Clin Sleep Med", "Sleep Health", "Sleep Breath",
+      "Mult Scler", "Mult Scler Relat Disord", "J Headache Pain", "Headache", "Pain", "J Pain", "Eur J Pain", "J Pain Symptom Manage",
+      "Neurocrit Care", "J Crit Care", "J Intensive Care Med", "Transl Stroke Res", "Neuroepidemiology", "Neurol Genet",
+      "J Neuropathol Exp Neurol", "Acta Neuropathol Commun", "Brain Pathol", "Brain Imaging Behav", "Neuroimage Clin",
+      "Hum Brain Mapp", "Cereb Cortex", "Dev Cogn Neurosci", "Brain Struct Funct", "Netw Neurosci", "Brain Topogr",
+      "Transl Psychiatry", "Br J Psychiatry", "Psychol Med", "J Clin Psychiatry", "Int J Geriatr Psychiatry", "Am J Geriatr Psychiatry",
+      "J Geriatr Psychiatry Neurol", "Int Psychogeriatr", "Alzheimers Dement (Amst)", "Alzheimers Dement (N Y)", "J Prev Alzheimers Dis",
+      "J Am Geriatr Soc", "J Gerontol A Biol Sci Med Sci", "J Gerontol B Psychol Sci Soc Sci", "Gerontologist", "Age Ageing", "Geroscience",
+      "J Cachexia Sarcopenia Muscle", "J Am Med Dir Assoc", "J Gen Intern Med", "Mayo Clin Proc", "Ann Med", "J Transl Med",
+      "Am J Epidemiol", "Int J Epidemiol", "Eur J Epidemiol", "Epidemiology", "Prev Med", "Am J Prev Med", "Soc Sci Med", "Health Aff (Millwood)", "J Glob Health",
+      "J Am Heart Assoc", "Diabetes Obes Metab", "Cardiovasc Diabetol", "J Clin Endocrinol Metab", "Hypertension", "Heart", "Heart Rhythm",
+      "Circ Genom Precis Med", "Arterioscler Thromb Vasc Biol", "J Hypertens", "Am Heart J",
+      "Cancer", "Int J Cancer", "Br J Cancer", "Cancer Epidemiol Biomarkers Prev", "JCO Clin Cancer Inform",
+      "J Am Med Inform Assoc", "J Biomed Inform", "Bioinformatics", "Stat Med", "PLoS Genet", "Hum Mol Genet", "Eur J Hum Genet", "Genet Epidemiol",
+      "Spine (Phila Pa 1976)", "Arch Phys Med Rehabil", "Disabil Rehabil", "Neurorehabil Neural Repair", "J Head Trauma Rehabil",
+      "BMJ Open Diabetes Res Care", "J Am Acad Child Adolesc Psychiatry", "J Child Psychol Psychiatry", "J Clin Psychiatry"
+    ]
+  }
+}

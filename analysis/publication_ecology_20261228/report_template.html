@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <script>
+    // This is the build source. Redirect anyone who opens it directly to the self-contained briefing.
+    if (location.pathname.replace(/\\/g, '/').endsWith('/report_template.html')) {
+      location.replace('../../15_数据库发表生态可视化汇报_20261228.html' + location.hash);
+    }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>100 个公共数据库的发表生态地形图 · 神经病学方向 · 2016–2025</title>
+  <style>
+    :root {
+      --bg: #f3f5f4;
+      --paper: #ffffff;
+      --ink: #17282c;
+      --muted: #5d6c71;
+      --faint: #65767a;
+      --line: #d9e2df;
+      --line-strong: #c1ceca;
+      --teal: #0e7c78;
+      --teal-deep: #0b4f4c;
+      --teal-soft: #e3f2ef;
+      --coral: #c7535b;
+      --coral-soft: #fae9ea;
+      --amber: #d28b1f;
+      --amber-soft: #fbf1df;
+      --blue: #356da6;
+      --blue-soft: #e8f0f8;
+      --slate: #758195;
+      --slate-soft: #edf0f4;
+      --shadow: 0 8px 22px rgba(23, 40, 44, 0.06);
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, select { font: inherit; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 251, 250, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--teal-deep); white-space: nowrap; }
+    .brand-mark { font-size: 11px; font-weight: 700; color: #fff; background: var(--teal-deep); padding: 4px 7px; border-radius: 4px; }
+    .topnav { display: flex; gap: 20px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+    .topnav::-webkit-scrollbar { display: none; }
+    .topnav a { color: #4f6065; text-decoration: none; font-size: 12px; font-weight: 600; white-space: nowrap; }
+    .topnav a:hover { color: var(--teal-deep); }
+    .band { width: 100%; }
+    section[id] { scroll-margin-top: 56px; }
+    .band.white { background: var(--paper); border-top: 1px solid #e1e8e6; border-bottom: 1px solid #e1e8e6; }
+    .inner { max-width: 1360px; margin: 0 auto; padding: 52px 28px; }
+    .hero {
+      background:
+        radial-gradient(circle at 1px 1px, rgba(14, 124, 120, 0.08) 1px, transparent 0) 0 0 / 24px 24px,
+        #f8faf9;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero .inner { padding-top: 40px; padding-bottom: 36px; }
+    .hero-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 24px; }
+    .kicker { font-size: 12px; font-weight: 700; color: var(--teal); margin-bottom: 10px; }
+    h1 { margin: 0; font-size: clamp(34px, 4.2vw, 54px); line-height: 1.16; font-weight: 700; color: #122c2d; }
+    h1 em { font-style: normal; color: var(--teal); }
+    .hero-sub { margin: 14px 0 0; max-width: 740px; color: #526469; font-size: 15px; }
+    .hero-meta { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; max-width: 360px; }
+    .meta-tag { border: 1px solid var(--line-strong); background: rgba(255,255,255,.72); border-radius: 6px; padding: 5px 9px; font-size: 11px; color: #4e6265; white-space: nowrap; }
+    .stat-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .stat-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 17px 14px; min-height: 124px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 6px rgba(23,40,44,.025); }
+    .stat-label { color: var(--muted); font-size: 12px; font-weight: 600; }
+    .stat-value { font-family: "Bahnschrift", "Segoe UI", sans-serif; font-size: 34px; line-height: 1.05; font-weight: 600; color: #123436; }
+    .stat-value small { font-family: "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 4px; }
+    .stat-note { color: var(--faint); font-size: 11px; }
+    .headline-strip { margin-top: 16px; padding: 14px 18px; background: #143f40; color: #eaf4f2; border-radius: var(--radius); display: flex; gap: 18px; align-items: center; }
+    .headline-strip strong { color: #fff; white-space: nowrap; font-size: 13px; }
+    .headline-strip span { font-size: 13px; color: #d4e7e4; }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 22px; }
+    .sec-num { font: 700 12px "Bahnschrift", "Segoe UI", sans-serif; color: var(--teal); margin-bottom: 5px; }
+    h2 { margin: 0; font-size: 28px; line-height: 1.25; font-weight: 700; color: #142d30; }
+    .sec-head p { margin: 0; max-width: 560px; color: var(--muted); font-size: 13px; }
+    .chart-shell { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px 10px; box-shadow: var(--shadow); }
+    .chart-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; padding: 3px 4px 9px; }
+    .chip-row { display: flex; gap: 7px; flex-wrap: wrap; }
+    .filter-chip { border: 1px solid var(--line-strong); background: #fff; border-radius: 6px; padding: 5px 10px; font-size: 12px; color: #44565a; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; }
+    .filter-chip:hover { border-color: #8caaa5; }
+    .filter-chip.active { background: var(--teal-soft); border-color: var(--teal); color: var(--teal-deep); font-weight: 700; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: 0 0 auto; }
+    .toolbar-note { color: var(--faint); font-size: 11px; }
+    .chart-large { width: 100%; height: 630px; }
+    .chart-medium { width: 100%; height: 640px; }
+    .chart-tall { width: 100%; height: 720px; }
+    .quadrants { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .quadrant { border-top: 3px solid var(--q, var(--teal)); background: #f8faf9; padding: 11px 13px 12px; border-radius: 0 0 6px 6px; }
+    .quadrant h3 { margin: 0 0 4px; font-size: 13px; color: #1b3436; }
+    .quadrant p { margin: 0; color: var(--muted); font-size: 12px; }
+    .split-2 { display: grid; grid-template-columns: minmax(0, 2.05fr) minmax(290px, .95fr); gap: 18px; align-items: stretch; }
+    .insight-panel { background: #143f40; color: #d6e9e5; border-radius: var(--radius); padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 15px; }
+    .insight-panel h3 { margin: 0; color: #fff; font-size: 17px; }
+    .insight-item { padding-top: 12px; border-top: 1px solid rgba(220, 241, 235, .18); }
+    .insight-item strong { display: block; color: #fff; font-size: 13px; margin-bottom: 3px; }
+    .insight-item p { margin: 0; color: #c7dfda; font-size: 12px; }
+    .insight-takeaway { margin-top: auto; padding: 13px 14px; border: 1px solid rgba(220, 241, 235, .2); background: rgba(255, 255, 255, .065); border-radius: 6px; }
+    .insight-takeaway strong { display: block; color: #fff; font-size: 12px; margin-bottom: 4px; }
+    .insight-takeaway p { margin: 0; color: #d3e7e3; font-size: 12px; }
+    .overall-dist { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px 15px; margin-bottom: 14px; }
+    .dist-top { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; margin-bottom: 10px; flex-wrap: wrap; }
+    .dist-top strong { font-size: 14px; }
+    .dist-top span { color: var(--muted); font-size: 12px; }
+    .dist-bar { display: flex; width: 100%; height: 15px; background: #edf1f1; border-radius: 3px; overflow: hidden; }
+    .dist-bar i { display: block; height: 100%; }
+    .dist-legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+    .dist-legend div { display: flex; align-items: center; gap: 7px; font-size: 12px; color: #4f6065; }
+    .dist-legend b { color: #183235; }
+    .domain-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .domain-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 17px 18px 16px; box-shadow: 0 2px 7px rgba(23,40,44,.025); }
+    .domain-card.wide { grid-column: 1 / -1; }
+    .domain-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 5px; }
+    .domain-head h3 { margin: 0; font-size: 16px; color: #173539; }
+    .domain-count { color: var(--teal); font: 600 12px "Bahnschrift", "Segoe UI", sans-serif; white-space: nowrap; }
+    .domain-note { margin: 0 0 11px; color: var(--muted); font-size: 12px; min-height: 36px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .db-chip { --tone: var(--slate); border: 1px solid var(--line); background: #fbfcfc; border-radius: 6px; padding: 4px 8px; font-size: 12px; font-weight: 600; color: #26383c; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+    .db-chip:hover { border-color: #8ba6a1; background: #fff; }
+    .db-chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--tone); flex: 0 0 auto; }
+    .tone-up { --tone: #128a86; }
+    .tone-flat { --tone: #7c8a94; }
+    .tone-warm { --tone: #d18a20; }
+    .tone-down { --tone: #c7545c; }
+    .tone-low { --tone: #9aa6b3; }
+    .tone-proxy { --tone: #aeb8b7; }
+    .priority-layout { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 16px; align-items: start; }
+    .pick-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 14px; box-shadow: var(--shadow); }
+    .pick-card.pick-a { border-top: 4px solid var(--teal); }
+    .pick-card.pick-b { border-top: 4px solid var(--blue); }
+    .pick-card.pick-c { border-top: 4px solid var(--coral); }
+    .pick-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; margin-bottom: 4px; }
+    .pick-head h3 { margin: 0; font-size: 17px; }
+    .pick-head span { font-size: 11px; color: var(--faint); white-space: nowrap; }
+    .pick-desc { margin: 0 0 12px; color: var(--muted); font-size: 12px; min-height: 38px; }
+    .pick-list { display: grid; gap: 2px; }
+    .pick-list.two-col { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+    .pick-row { display: grid; grid-template-columns: minmax(92px, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid #edf1f0; }
+    .pick-row:last-child { border-bottom: 0; }
+    .pick-name { min-width: 0; }
+    .pick-name strong { display: block; font-size: 12px; color: #1a3336; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pick-name small { display: block; color: var(--faint); font-size: 10.5px; margin-top: 1px; white-space: nowrap; }
+    .pick-metrics { text-align: right; white-space: nowrap; }
+    .pick-metrics b { font: 600 12px "Bahnschrift", "Segoe UI", sans-serif; color: #183d3d; }
+    .pick-metrics span { display: block; color: var(--faint); font-size: 10.5px; }
+    .table-shell { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .table-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; padding: 15px 18px 14px; background: #fafcfb; border-bottom: 1px solid var(--line); }
+    .field { display: flex; flex-direction: column; gap: 5px; font-size: 11px; color: var(--muted); font-weight: 700; }
+    .field input, .field select { height: 36px; border: 1px solid #c7d4d0; border-radius: 6px; padding: 0 10px; font-size: 12px; font-weight: 500; color: #1d3034; background: #fff; min-width: 162px; }
+    .field input { min-width: 245px; }
+    .field input:focus, .field select:focus { outline: 2px solid rgba(14,124,120,.2); border-color: var(--teal); }
+    .result-count { margin-left: auto; color: var(--muted); font-size: 12px; padding-bottom: 9px; white-space: nowrap; }
+    .table-wrap { overflow: auto; max-height: 780px; }
+    table { width: 100%; min-width: 1120px; border-collapse: collapse; }
+    thead th { position: sticky; top: 0; z-index: 3; background: #f1f6f4; color: #526469; font-size: 11px; font-weight: 700; text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    thead th.num { text-align: right; }
+    tbody td { padding: 10px 12px; border-bottom: 1px solid #edf1f0; vertical-align: middle; font-size: 12px; }
+    tbody tr:hover { background: #f7faf9; }
+    .db-name strong { display: block; color: #173336; font-size: 13px; }
+    .db-name span { display: block; color: #718084; font-size: 11px; margin-top: 1px; max-width: 250px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .group-cell { white-space: nowrap; color: #405358; }
+    .group-cell i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 6px; vertical-align: 1px; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .vol-num { font-weight: 700; color: #183a3a; }
+    .vol-track { width: 118px; height: 4px; background: #e8eeec; border-radius: 2px; margin-top: 5px; overflow: hidden; }
+    .vol-fill { height: 100%; background: #84b3ad; border-radius: 2px; }
+    .high-num { font-weight: 700; color: var(--teal-deep); }
+    .pill { display: inline-flex; align-items: center; justify-content: center; padding: 3px 7px; border-radius: 5px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+    .pill.up { background: #e1f1ef; color: #0b625e; }
+    .pill.flat { background: #edf0f3; color: #50606a; }
+    .pill.warm { background: #fbf1df; color: #895b13; }
+    .pill.down { background: #fbe8e9; color: #9a343d; }
+    .pill.low { background: #eef1f4; color: #667482; }
+    .flag { display: inline-block; margin-left: 4px; padding: 1px 4px; border: 1px solid #d6dfdd; border-radius: 3px; color: #7d8c90; font-size: 10px; font-weight: 600; vertical-align: 1px; }
+    .flag.warn { color: #9a6518; border-color: #e8cfa1; background: #fff9ee; }
+    .empty { padding: 36px; text-align: center; color: var(--muted); }
+    .method-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; }
+    .method-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .method-box p { margin: 0 0 8px; color: var(--muted); font-size: 12px; }
+    .method-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 12px; }
+    .method-list li { margin-bottom: 6px; }
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .source-link { display: inline-flex; align-items: center; padding: 5px 9px; border: 1px solid var(--line-strong); border-radius: 6px; color: var(--teal-deep); text-decoration: none; font-size: 12px; font-weight: 600; background: #fff; }
+    .source-link:hover { border-color: var(--teal); }
+    .footer { background: #112f31; color: #c7dcd8; padding: 20px 28px; }
+    .footer-inner { max-width: 1360px; margin: 0 auto; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 11px; }
+    .footer strong { color: #fff; }
+    .footer a { color: #d9efea; text-underline-offset: 2px; }
+    .footer-follow { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(199, 220, 216, 0.18); align-items: center; gap: 12px 24px; }
+    .follow-copy { display: flex; flex-direction: column; gap: 4px; line-height: 1.5; }
+    .follow-copy strong { font-size: 13px; }
+    .follow-copy span { color: #a9c6c1; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+    .footer a.social-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 11px; border: 1px solid rgba(217, 239, 234, 0.24); border-radius: 6px; background: rgba(255, 255, 255, 0.045); color: #f4fbf9; text-decoration: none; font-size: 11px; font-weight: 600; line-height: 1.2; transition: background 0.16s ease, border-color 0.16s ease; }
+    .footer a.social-link:hover, .footer a.social-link:focus-visible { background: rgba(217, 239, 234, 0.12); border-color: rgba(217, 239, 234, 0.52); color: #fff; }
+    .social-platform { color: #fff; }
+    .social-link svg { width: 13px; height: 13px; flex: none; opacity: 0.8; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    @media (max-width: 1120px) {
+      .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .priority-layout { grid-template-columns: 1fr 1fr; }
+      .pick-card.pick-a { grid-column: 1 / -1; }
+      .split-2 { grid-template-columns: 1fr; }
+      .insight-panel { display: grid; grid-template-columns: repeat(3, 1fr); }
+      .insight-panel h3 { grid-column: 1 / -1; }
+    }
+    @media (max-width: 820px) {
+      .topbar-inner { padding: 0 16px; }
+      .brand span:last-child { display: none; }
+      .footer { padding: 20px 16px 22px; }
+      .footer-follow { margin-top: 16px; padding-top: 16px; align-items: flex-start; }
+      .social-links { margin-left: 0; width: 100%; }
+      .footer a.social-link { flex: 1 1 84px; justify-content: center; }
+      .inner { padding: 38px 16px; }
+      .hero-top { align-items: flex-start; flex-direction: column; gap: 14px; }
+      .hero-meta { justify-content: flex-start; max-width: none; }
+      .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .headline-strip { align-items: flex-start; flex-direction: column; gap: 4px; }
+      .sec-head { align-items: flex-start; flex-direction: column; gap: 8px; }
+      h2 { font-size: 24px; }
+      .quadrants, .domain-grid, .priority-layout { grid-template-columns: 1fr; }
+      .pick-list.two-col { grid-template-columns: 1fr; }
+      .chart-large { height: 540px; }
+      .chart-medium { height: 620px; }
+      .chart-tall { height: 720px; }
+      .insight-panel { display: flex; }
+      .dist-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .method-grid { grid-template-columns: 1fr; }
+      .field input { min-width: 0; width: 100%; }
+      .field input, .field select { min-width: 0; width: 100%; }
+      .field { flex: 1 1 160px; }
+      .result-count { margin-left: 0; width: 100%; }
+    }
+    @media (max-width: 520px) {
+      .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .stat-card { min-height: 108px; padding: 14px 14px 12px; }
+      .stat-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      .stat-value { font-size: 30px; }
+      .hero h1 { font-size: 34px; }
+      .chart-large { height: 520px; }
+    }
+    @media print {
+      .topbar { position: static; }
+      body { background: #fff; }
+      .band { break-inside: avoid; }
+      .table-wrap { max-height: none; overflow: visible; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-mark">无糖可乐每日饮</span><span>神经病学方向公共数据库地图</span></div>
+      <nav class="topnav" aria-label="报告目录">
+        <a href="#matrix">规模与层级</a>
+        <a href="#momentum">近三年走势</a>
+        <a href="#tiers">期刊层级</a>
+        <a href="#domains">领域地图</a>
+        <a href="#priority">优先池</a>
+        <a href="#tableSection">100 库明细</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="band hero" id="overview">
+      <div class="inner">
+        <div class="hero-top">
+          <div>
+            <div class="kicker">PUBLICATION ECOLOGY · 2016—2025</div>
+            <h1>100 个公共数据库的<br><em>发表生态地形图</em></h1>
+            <p class="hero-sub">面向神经病学方向及邻近领域。用公开论文题录，看清 100 个队列、登记库、电子病历与开放平台的文章规模、常见期刊去向和近三年热度。</p>
+          </div>
+          <div class="hero-meta" aria-label="数据口径">
+            <span class="meta-tag">公开论文题录</span>
+            <span class="meta-tag">2016–2025</span>
+            <span class="meta-tag">Europe PMC + PubMed</span>
+            <span class="meta-tag">快照 2026-12-28</span>
+          </div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card"><div class="stat-label">候选数据库</div><div class="stat-value">100<small>个</small></div><div class="stat-note">覆盖神经专病、老龄人群、EHR、医保、重症与肿瘤等</div></div>
+          <div class="stat-card"><div class="stat-label">清理后可比论文</div><div class="stat-value">142,993<small>篇</small></div><div class="stat-note">Europe PMC · 2016–2025 · 跨库未去重</div></div>
+          <div class="stat-card"><div class="stat-label">较高层级论文 T1+T2</div><div class="stat-value">7.1<small>%</small></div><div class="stat-note">发表在顶刊、子刊及领域旗舰刊的比例</div></div>
+          <div class="stat-card"><div class="stat-label">近三年加速增长</div><div class="stat-value">43<small>个</small></div><div class="stat-note">97 个有可比画像的数据库中</div></div>
+          <div class="stat-card"><div class="stat-label">论文太少，待核实</div><div class="stat-value">12<small>个</small></div><div class="stat-note">先分清小体量、新平台与名称被低估</div></div>
+        </div>
+        <div class="headline-strip"><strong>一句话总结</strong><span>发文多，不代表更容易进顶刊或子刊。有的库体量很大、竞争拥挤；有的库规模不大，却常出现在较高层级期刊；还有一些平台的实际使用量被论文题录统计低估了。</span></div>
+      </div>
+    </section>
+
+    <section class="band white" id="matrix">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">01 / PORTFOLIO MAP</div><h2>一张图看懂：规模、期刊层级与引用表现</h2></div>
+          <p>每个点是一个数据库。横轴是近十年清理后的论文量，越往右越多；纵轴是较高层级期刊（T1+T2）占比，越往上越高；气泡越大，篇均被引越高。右上角代表论文多，而且较高层级期刊占比也高。</p>
+        </div>
+        <div class="chart-shell">
+          <div class="chart-toolbar">
+            <div class="chip-row" id="scatterFilters" aria-label="按数据库组筛选"></div>
+            <div class="toolbar-note">97 个可比数据库 · 图中只标出代表库，其他点可悬停 · 3 个机构/资助代理见明细</div>
+          </div>
+          <div id="scatterChart" class="chart-large" role="img" aria-label="数据库规模、期刊层级与被引散点图"></div>
+        </div>
+        <div class="quadrants">
+          <div class="quadrant" style="--q:#0e7c78"><h3>右上 · 产出多，较高层级期刊占比也高</h3><p>代表库包括 UK Biobank、ADNI、ARIC、Framingham、MESA、HCP 等，是综合表现较均衡的主力池。</p></div>
+          <div class="quadrant" style="--q:#356da6"><h3>左上 · 规模较小，较高层级期刊占比高</h3><p>论文总量未必最大，但较常进入顶刊、子刊或领域旗舰刊：GWTG-Stroke、MSBase、NACC、MVP、AIBL、CENTER-TBI 等。</p></div>
+          <div class="quadrant" style="--q:#c7535b"><h3>右下 · 体量大，竞争拥挤</h3><p>论文多，但较高层级期刊占比较低：TCGA/GDC、NHANES、CHARLS、MIMIC-IV、TriNetX、HCUP/NIS、NCDB 等。</p></div>
+          <div class="quadrant" style="--q:#758195"><h3>左下 · 规模小或名称被低估</h3><p>可能是新平台、专病小库，也可能大量论文没有在标题或摘要中写出数据库名。需要结合访问方式和官方发表清单判断。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="momentum">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">02 / RECENT MOMENTUM</div><h2>谁在升温，谁在降温</h2></div>
+          <p>把近三年（2023–2025）的年均论文量与 2020–2022 年比较。1.0× 表示持平；超过 1.3× 算加速增长，低于 0.7× 算明显回落。</p>
+        </div>
+        <div class="split-2">
+          <div class="chart-shell">
+            <div class="chart-toolbar"><div class="toolbar-note">横轴为近期倍数：数值越高，近三年论文量相对前三年增长越快 · 图中展示 39 个代表数据库</div></div>
+            <div id="momentumChart" class="chart-tall" role="img" aria-label="数据库近三年论文量变化倍数条形图"></div>
+          </div>
+          <aside class="insight-panel">
+            <h3>怎么读这张图</h3>
+            <div class="insight-item"><strong>快速增长</strong><p>FinnGen 10.46×、MIMIC-IV 10.45×、TriNetX 10.06×。这些平台从较低基数迅速放量，近年论文供给增长最快，竞争也在同步升温。</p></div>
+            <div class="insight-item"><strong>大体量平台仍在扩张</strong><p>NHANES 3.77×、CHARLS 3.85×、GBD 2.74×、UK Biobank 2.50×。原本体量就大，近三年还在加速，说明新增投稿与竞争也会继续增加。</p></div>
+            <div class="insight-item"><strong>部分平台从高位回落</strong><p>Taiwan NHIRD 0.69×、CENTER-TBI 0.51×、NARCOMS 0.30×。需要结合数据版本、中心团队集中发表和数据库名称变化理解，不能直接等同于数据失去价值。</p></div>
+            <div class="insight-item"><strong>平台期仍可能持续产出</strong><p>TCGA/GDC 1.01×、CMS/Medicare 1.05×、ARIC 1.06×。发文量趋稳的平台仍能产生有影响力的研究，新的增量更依赖更好的问题、链接数据或方法。</p></div>
+            <div class="insight-item"><strong>颜色怎么读</strong><p><span class="dot" style="background:#128a86"></span> 青绿：加速或仍在上升 · <span class="dot" style="background:#7c8a94"></span> 灰：高位平台 · <span class="dot" style="background:#d18a20"></span> 琥珀：降温 · <span class="dot" style="background:#c7545c"></span> 红：明显回落。</p></div>
+            <div class="insight-takeaway"><strong>倍数是速度，不能单独代表质量</strong><p>新平台从少量论文起步时，倍数容易被放大；成熟平台即使总量持平，也可能持续产出顶刊和子刊。完整数值见下方 100 库明细。</p></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band white" id="tiers">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">03 / WHERE THE PAPERS LAND</div><h2>这些论文，主要发到什么层级？</h2></div>
+          <p>按期刊把论文分为 T1 顶刊或顶级领域刊、T2 子刊或领域旗舰、T3 专科强刊和其他期刊。分层采用统一编辑规则，便于横向比较，不替代官方 JCR 分区或影响因子。</p>
+        </div>
+        <div class="overall-dist">
+          <div class="dist-top"><strong>全部可比论文的期刊层级分布</strong><span>142,993 篇 · 97 个有可比画像的数据库 · 跨库可能重叠</span></div>
+          <div class="dist-bar" aria-label="全部可比论文的期刊层级分布">
+            <i style="width:1.7%;background:#0b4f4c"></i><i style="width:5.4%;background:#2a8d81"></i><i style="width:9.8%;background:#e1a33d"></i><i style="width:83.1%;background:#dde3e8"></i>
+          </div>
+          <div class="dist-legend">
+            <div><span class="dot" style="background:#0b4f4c"></span><span>T1 顶刊 <b>1.7%</b></span></div>
+            <div><span class="dot" style="background:#2a8d81"></span><span>T2 子刊/旗舰 <b>5.4%</b></span></div>
+            <div><span class="dot" style="background:#e1a33d"></span><span>T3 专科强刊 <b>9.8%</b></span></div>
+            <div><span class="dot" style="background:#c6d0d7"></span><span>其他 / 广泛 OA <b>83.1%</b></span></div>
+          </div>
+        </div>
+        <div class="chart-shell">
+          <div class="chart-toolbar"><div class="toolbar-note">21 个代表数据库 · 每行合计 100% · 数据库名称后是它的 T1+T2 合计占比 · 色块内数字为该层级占比</div></div>
+          <div id="tierChart" class="chart-medium" role="img" aria-label="代表性数据库期刊层级堆叠条形图"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="domains">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">04 / DOMAIN ATLAS</div><h2>神经病学方向及邻近领域，都有什么库？</h2></div>
+          <p>按主要数据资产分为 10 类。圆点颜色表示近三年走势；点击任意数据库名称，可直接跳到下方对应明细。</p>
+        </div>
+        <div class="domain-grid" id="domainGrid"></div>
+      </div>
+    </section>
+
+    <section class="band white" id="priority">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">05 / PRIORITY LENS</div><h2>如果先挑一批深入看，从哪里开始？</h2></div>
+          <p>这是只从发表数据出发的初筛。第一层看较高层级期刊占比高、整体持续活跃的旗舰候选；第二层看近三年成长较快的后备；第三层提醒体量大、竞争拥挤的平台。最终选择还要结合访问资格、费用、变量字典与个人资源。</p>
+        </div>
+        <div class="priority-layout" id="priorityLayout"></div>
+      </div>
+    </section>
+
+    <section class="band" id="tableSection">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">06 / ALL 100 DATABASES</div><h2>100 个数据库全景明细</h2></div>
+          <p>可按名称、编号、数据库组、近三年走势和指标排序。论文数为清理后的题录量；T1+T2 是顶刊、子刊和领域旗舰刊的合计占比；T3 是专科强刊占比；“近期倍数”是近三年相对 2020–2022 年的年均产出倍数。</p>
+        </div>
+        <div class="table-shell">
+          <div class="table-controls">
+            <label class="field">搜索数据库<input id="searchInput" type="search" placeholder="例如 PPMI、NHANES、EHR、ADNI"></label>
+            <label class="field">数据库组<select id="groupFilter"></select></label>
+            <label class="field">走势<select id="trendFilter"></select></label>
+            <label class="field">排序<select id="sortSelect">
+              <option value="clean_n">论文量从高到低</option>
+              <option value="t12_share">较高层级 T1+T2 从高到低</option>
+              <option value="t3_share">T3 占比从高到低</option>
+              <option value="momentum">近期倍数从高到低</option>
+              <option value="old_cites">2016–19 篇均被引从高到低</option>
+              <option value="id">按编号</option>
+            </select></label>
+            <div class="result-count" id="resultCount" aria-live="polite"></div>
+          </div>
+          <div class="table-wrap">
+            <table aria-label="100 个数据库发表生态明细">
+              <thead>
+                <tr>
+                  <th>数据库</th>
+                  <th>数据库组</th>
+                  <th class="num">论文数</th>
+                  <th class="num" title="T1 顶刊/顶级领域刊与 T2 子刊/领域旗舰刊合计占比">较高层级 T1+T2</th>
+                  <th class="num" title="T3 专科强刊占比">专科强刊 T3</th>
+                  <th class="num" title="近三年年均论文量 ÷ 2020–2022 年年均论文量">近期倍数</th>
+                  <th>趋势</th>
+                  <th class="num" title="2016–2019 年发表论文的篇均被引，引用时间更充分">2016–19 篇均被引</th>
+                  <th>首选期刊</th>
+                </tr>
+              </thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band white" id="method">
+      <div class="inner">
+        <div class="sec-head">
+          <div><div class="sec-num">07 / METHOD & CAVEATS</div><h2>数据怎么统计，哪些不能直接比较</h2></div>
+          <p>这是一份用于建立广度认知的文献计量地图。统计对象是公开论文题录，没有读取任何参与者级原始数据。</p>
+        </div>
+        <div class="method-grid">
+          <div class="method-box">
+            <h3>数字是怎么来的</h3>
+            <ul class="method-list">
+              <li><b>论文规模：</b>在 PubMed 与 Europe PMC 的标题或摘要中检索数据库名称或常用缩写，覆盖 2016–2025 年。100 个候选都有分阶段计数；14 个容易与同名缩写混淆的对象，已加入疾病、平台或机构语境重新检索。</li>
+              <li><b>论文筛选：</b>Europe PMC 主分析排除更正、评论、社论、通讯、新闻、撤稿、会议摘要等非研究项；综述保留并单独计数。这样得到 142,993 篇“清理后可比论文”，跨数据库可能有重叠。</li>
+              <li><b>期刊层级：</b>采用公开可复现的编辑规则。T1 如 Nature、Lancet、NEJM、JAMA、Brain；T2 如 Neurology、Stroke、Nature Communications；T3 为专科强刊；其余归入其他期刊或广泛 OA。层级只用于横向比较。</li>
+              <li><b>近期倍数：</b>近三年年均论文量 ÷ 2020–2022 年年均论文量。清理后不足 20 篇的数据库标记“论文太少，待核实”，避免把少量论文造成的大幅波动误读为趋势。</li>
+            </ul>
+            <div class="source-links">
+              <a class="source-link" href="data/publication_ecology_100.csv" target="_blank" rel="noopener">机器可读生态表 CSV</a>
+              <a class="source-link" href="docs/METHODS_AND_LIMITATIONS.md" target="_blank" rel="noopener">方法、口径与限制</a>
+              <a class="source-link" href="data/database_candidates.csv" target="_blank" rel="noopener">候选总表 CSV</a>
+            </div>
+          </div>
+          <div class="method-box">
+            <h3>读图时请注意</h3>
+            <ul class="method-list">
+              <li><b>论文题录会低估部分平台。</b>只有标题或摘要中写了数据库名的论文才会计入。很多平台名只出现在方法或致谢里，BioLINCC、Gateway、NIMH Data Archive、NSRR、TUH EEG、DANDI、OpenNeuro 等平台的数字并不代表全部使用量。</li>
+              <li><b>机构或资助代理不参与比较。</b>Findata、Danish Health Data Authority、Swedish Research Council 检索到的往往是机构提及或资助致谢，不能代表数据库产出。它们在明细表保留，但不进入排名图。</li>
+              <li><b>新论文的被引次数仍在累积。</b>2023–2025 年论文发表时间较短，因此另列 2016–2019 年成熟队列的篇均被引。没有早期论文样本的对象留空。</li>
+              <li><b>主题词只用于观察方向。</b>主题来自题名关键词和代表性高被引论文，适合做广度线索，不能代替全文精读或系统综述。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div><strong>无糖可乐每日饮 · 神经病学方向公共数据库地图</strong> · 数据快照 2026-12-28 · 只使用公开论文题录</div>
+      <div>100 个候选 · 142,993 篇可比论文 · 期刊层级为编辑规则，不代表官方 JCR 分区或影响因子 · <a href="https://github.com/DietCokeEverydayDrinker/neuro-public-database-atlas" target="_blank" rel="noopener">开源数据与代码</a></div>
+    </div>
+    <div class="footer-inner footer-follow">
+      <div class="follow-copy">
+        <strong>关注「无糖可乐每日饮」</strong>
+        <span>欢迎一起交流临床科研、公共数据与科研工具。</span>
+      </div>
+      <div class="social-links" aria-label="创作者主页">
+        <a class="social-link social-xhs" href="https://www.xiaohongshu.com/user/profile/69666bf30000000003012a27" target="_blank" rel="noopener noreferrer" aria-label="在小红书查看无糖可乐每日饮的主页">
+          <span class="social-platform">小红书</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <a class="social-link social-bili" href="https://space.bilibili.com/198039978" target="_blank" rel="noopener noreferrer" aria-label="在 Bilibili 查看无糖可乐每日饮的主页">
+          <span class="social-platform">Bilibili</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+        <a class="social-link social-douyin" href="https://www.douyin.com/user/MS4wLjABAAAAXMCmE_ka7PaiDRUxSr_GAZVeBPlI2DogI1vK8fAxvlFOSSuvRgQcCuFmFpMvfHEB" target="_blank" rel="noopener noreferrer" aria-label="在抖音查看无糖可乐每日饮的主页，抖音号 71057291587">
+          <span class="social-platform">抖音</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>/*__ECHARTS__*/</script>
+  <script>
+    const DB = /*__DB_DATA__*/;
+
+    const GROUP_DEFS = {
+      neuro:    { label: '神经专病与影像', color: '#c7535b', symbol: 'circle', soft: '#fae9ea' },
+      aging:    { label: '老龄与人群调查', color: '#0e8c8b', symbol: 'roundRect', soft: '#e3f2ef' },
+      ehr:      { label: '电子病历、理赔与重症', color: '#d28b1f', symbol: 'diamond', soft: '#fbf1df' },
+      cardio:   { label: '心脑代谢、组学与肿瘤', color: '#356da6', symbol: 'triangle', soft: '#e8f0f8' },
+      platform: { label: '通用平台与方法', color: '#758195', symbol: 'emptyCircle', soft: '#edf0f4' },
+    };
+    const TREND_META = {
+      '加速上升': { tone: 'up', color: '#128a86', label: '较快增长' },
+      '仍在上升': { tone: 'up', color: '#128a86', label: '仍在增长' },
+      '高位平台/持平': { tone: 'flat', color: '#7c8a94', label: '相对平稳' },
+      '降温': { tone: 'warm', color: '#d18a20', label: '回落' },
+      '明显降温': { tone: 'down', color: '#c7545c', label: '明显回落' },
+      '命名量过低待核': { tone: 'low', color: '#9aa6b3', label: '待核实' },
+      '无可比题录': { tone: 'low', color: '#9aa6b3', label: '无可比' },
+    };
+    const fmtInt = (n) => Number(n || 0).toLocaleString('en-US');
+    const fmtNum = (n, digits = 1) => (n == null || Number.isNaN(Number(n))) ? '—' : Number(n).toFixed(digits);
+    const fmtCite = (n) => (n == null || Number.isNaN(Number(n))) ? '—' : Number(n).toFixed(1);
+    const shortById = Object.fromEntries(DB.map(d => [d.id, d]));
+    const dot = (color) => `<span class="dot" style="background:${color}"></span>`;
+
+    function trendMeta(d) {
+      if (d.proxy) return { tone: 'proxy', color: '#aeb8b7', label: '机构代理' };
+      return TREND_META[d.trend] || { tone: 'low', color: '#9aa6b3', label: d.trend || '待核' };
+    }
+    function pillHtml(d) {
+      const m = trendMeta(d);
+      return `<span class="pill ${m.tone}">${m.label}</span>`;
+    }
+    function chipHtml(id) {
+      const d = shortById[id];
+      if (!d) return '';
+      const m = trendMeta(d);
+      const title = `${d.short} · ${d.name_cn}｜${fmtInt(d.clean_n)} 篇｜T1+T2 ${fmtNum(d.t12_share)}%｜${m.label}${d.momentum != null ? '｜近期倍数 ' + fmtNum(d.momentum) + '×' : ''}`;
+      return `<button type="button" class="db-chip tone-${m.tone}" data-id="${d.id}" title="${title}">${d.short}</button>`;
+    }
+
+    // ---------- 01 Scatter ----------
+    const scatterChart = echarts.init(document.getElementById('scatterChart'), null, { renderer: 'canvas' });
+    // Deliberately selective labels keep the dense lower-right cluster readable; every point remains available on hover.
+    const LABEL_POS = {
+      N007: 'right', N003: 'right', N002: 'right', N001: 'right', N075: 'right', N074: 'right', N077: 'right',
+      N034: 'right', N022: 'right', N089: 'left', N080: 'right', N019: 'right', N029: 'right', N040: 'left',
+      N078: 'bottom', N042: 'top', N012: 'left', N092: 'left', N055: 'left', N008: 'top',
+    };
+    let activeGroup = 'all';
+
+    function bubbleSize(d) {
+      const cite = d.old_cites != null ? d.old_cites : (d.mean_cites != null ? d.mean_cites : 5);
+      return Math.max(10, Math.min(30, 9 + Math.sqrt(Math.max(0, cite)) * 1.8));
+    }
+
+    function scatterOption(groupKey) {
+      const rows = DB.filter(d => !d.proxy && (groupKey === 'all' || d.group === groupKey));
+      const series = Object.keys(GROUP_DEFS).map(key => {
+        const def = GROUP_DEFS[key];
+        const data = rows.filter(d => d.group === key).map(d => ({
+          value: [Math.max(1, d.clean_n), d.t12_share, d.id],
+          db: d,
+          symbolSize: bubbleSize(d),
+          itemStyle: { color: def.color, borderColor: '#ffffff', borderWidth: 1.1, opacity: 0.9 },
+          label: {
+            show: Object.prototype.hasOwnProperty.call(LABEL_POS, d.id),
+            formatter: d.short,
+            position: LABEL_POS[d.id] || 'right',
+            color: '#263a3d',
+            fontSize: 11,
+            fontWeight: 600,
+            distance: 5,
+            textBorderColor: 'rgba(255,255,255,.88)',
+            textBorderWidth: 2.5,
+          },
+        }));
+        return {
+          name: def.label,
+          type: 'scatter',
+          data,
+          symbol: def.symbol,
+          symbolSize: 14,
+          labelLayout: { hideOverlap: true },
+          emphasis: { scale: 1.3, itemStyle: { borderColor: '#17282c', borderWidth: 1.5, opacity: 1 } },
+        };
+      });
+      series.push({
+        name: '_reference',
+        type: 'scatter',
+        data: [],
+        silent: true,
+        markLine: {
+          silent: true,
+          symbol: 'none',
+          lineStyle: { color: '#9eaeaa', type: 'dashed', width: 1 },
+          label: { color: '#7a898d', fontSize: 11, backgroundColor: 'rgba(255,255,255,.8)', padding: [2, 4] },
+          data: [
+            { xAxis: 500, label: { show: false } },
+            { yAxis: 10, label: { formatter: '10% T1+T2', position: 'insideEndTop' } },
+          ],
+        },
+      });
+      return {
+        animationDuration: 550,
+        color: Object.values(GROUP_DEFS).map(g => g.color),
+        grid: { left: 66, right: 42, top: 36, bottom: 62, containLabel: false },
+        tooltip: {
+          trigger: 'item',
+          confine: true,
+          backgroundColor: '#ffffff',
+          borderColor: '#cfdbd8',
+          borderWidth: 1,
+          padding: [10, 12],
+          textStyle: { color: '#1d3034', fontSize: 12 },
+          formatter: (p) => {
+            const d = p.data && p.data.db;
+            if (!d) return '';
+            const g = GROUP_DEFS[d.group];
+            const cite = d.old_cites != null ? fmtNum(d.old_cites) + '（2016–19）' : (d.mean_cites != null ? fmtNum(d.mean_cites) + '（全期）' : '—');
+            return `<div style="min-width:220px;max-width:310px">
+              <div style="font-weight:700;font-size:13px;margin-bottom:4px;color:#163437">${dot(g.color)} ${d.short}</div>
+              <div style="color:#6b7a7e;font-size:11px;margin-bottom:8px">${d.name_cn} · ${d.groupLabel}</div>
+              <div style="display:grid;grid-template-columns:auto auto;gap:4px 18px;font-size:12px">
+                <span style="color:#6b7a7e">清理后论文</span><b style="text-align:right">${fmtInt(d.clean_n)} 篇</b>
+                <span style="color:#6b7a7e">较高层级 T1+T2</span><b style="text-align:right">${fmtNum(d.t12_share)}%</b>
+                <span style="color:#6b7a7e">专科强刊 T3</span><b style="text-align:right">${fmtNum(d.t3_share)}%</b>
+                <span style="color:#6b7a7e">近期倍数</span><b style="text-align:right">${d.momentum != null ? fmtNum(d.momentum) + '×' : '—'}</b>
+                <span style="color:#6b7a7e">篇均被引</span><b style="text-align:right">${cite}</b>
+                <span style="color:#6b7a7e">标题含神经主题</span><b style="text-align:right">${d.neuro_share != null ? fmtNum(d.neuro_share) + '%' : '—'}</b>
+              </div>
+              <div style="margin-top:8px;padding-top:7px;border-top:1px solid #e7eeec;color:#526469;font-size:11px">${d.trend} · 首选期刊：${d.top_journal}</div>
+              ${d.caveats ? `<div style="margin-top:5px;color:#8b6a2b;font-size:10.5px;line-height:1.45">注：${d.caveats.split('；')[0]}</div>` : ''}
+            </div>`;
+          },
+        },
+        xAxis: {
+          type: 'log',
+          logBase: 10,
+          min: 1,
+          max: 50000,
+          name: '近十年清理后文章量（对数刻度）',
+          nameLocation: 'middle',
+          nameGap: 38,
+          nameTextStyle: { color: '#5d6c71', fontSize: 12 },
+          axisLine: { lineStyle: { color: '#c7d2cf' } },
+          axisTick: { show: false },
+          splitLine: { lineStyle: { color: '#edf2f0', type: 'solid' } },
+          axisLabel: { color: '#6f7e82', fontSize: 11, formatter: (v) => v >= 10000 ? '1万' : v >= 1000 ? (v / 1000) + 'k' : String(v) },
+        },
+        yAxis: {
+          type: 'value',
+          min: 0,
+          max: 50,
+          interval: 10,
+          name: '高影响层级占比 T1+T2（%）',
+          nameLocation: 'middle',
+          nameGap: 42,
+          nameTextStyle: { color: '#5d6c71', fontSize: 12 },
+          axisLine: { show: true, lineStyle: { color: '#c7d2cf' } },
+          axisTick: { show: false },
+          splitLine: { lineStyle: { color: '#edf2f0' } },
+          axisLabel: { color: '#6f7e82', fontSize: 11, formatter: '{value}%' },
+        },
+        series,
+      };
+    }
+    function renderScatter(groupKey) {
+      activeGroup = groupKey;
+      scatterChart.setOption(scatterOption(groupKey), true);
+      document.querySelectorAll('#scatterFilters .filter-chip').forEach(btn => btn.classList.toggle('active', btn.dataset.group === groupKey));
+    }
+    function renderScatterFilters() {
+      const host = document.getElementById('scatterFilters');
+      const counts = { all: DB.filter(d => !d.proxy).length };
+      Object.keys(GROUP_DEFS).forEach(k => { counts[k] = DB.filter(d => !d.proxy && d.group === k).length; });
+      const items = [{ key: 'all', label: '全部', color: '#173336' }, ...Object.keys(GROUP_DEFS).map(k => ({ key: k, label: GROUP_DEFS[k].label, color: GROUP_DEFS[k].color }))];
+      host.innerHTML = items.map(it => `<button type="button" class="filter-chip ${it.key === 'all' ? 'active' : ''}" data-group="${it.key}">${dot(it.color)}${it.label} <span style="color:#829094">${counts[it.key]}</span></button>`).join('');
+      host.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => renderScatter(btn.dataset.group)));
+    }
+    renderScatterFilters();
+    renderScatter('all');
+
+    // ---------- 02 Momentum ----------
+    const MOMENTUM_IDS = [
+      'N010', 'N070', 'N079', 'N008', 'N056', 'N012', 'N013', 'N069', 'N055', 'N033', 'N007', 'N011',
+      'N096', 'N022', 'N002', 'N001', 'N098', 'N003', 'N042', 'N094', 'N043', 'N044', 'N059', 'N089',
+      'N092', 'N057', 'N075', 'N019', 'N090', 'N074', 'N071', 'N091', 'N100', 'N076', 'N095', 'N049',
+      'N006', 'N029', 'N021',
+    ];
+    function momentumRows() {
+      return MOMENTUM_IDS.map(id => shortById[id]).filter(Boolean).filter(d => d.momentum != null).sort((a, b) => b.momentum - a.momentum);
+    }
+    const momentumChart = echarts.init(document.getElementById('momentumChart'));
+    function renderMomentum() {
+      const rows = momentumRows();
+      const option = {
+        animationDuration: 500,
+        grid: { left: 128, right: 66, top: 16, bottom: 48, containLabel: false },
+        tooltip: {
+          trigger: 'axis',
+          axisPointer: { type: 'shadow' },
+          confine: true,
+          backgroundColor: '#ffffff',
+          borderColor: '#cfdbd8',
+          borderWidth: 1,
+          textStyle: { color: '#1d3034', fontSize: 12 },
+          formatter: (ps) => {
+            const p = ps[0];
+            const d = rows[p.dataIndex];
+            return `<div style="min-width:230px">
+              <div style="font-weight:700;margin-bottom:4px;color:#163437">${d.short}</div>
+              <div style="color:#6b7a7e;font-size:11px;margin-bottom:7px">${d.name_cn}</div>
+              <div style="font-size:12px;line-height:1.8">近期倍数（近三年 ÷ 2020–22 年均）：<b>${fmtNum(d.momentum)}×</b><br>
+              2016–19 / 2020–22 / 2023–25 论文量：<b>${fmtInt(d.early)} / ${fmtInt(d.mid)} / ${fmtInt(d.recent)}</b><br>
+              趋势：<b>${d.trend}</b></div></div>`;
+          },
+        },
+        xAxis: {
+          type: 'value',
+          min: 0,
+          max: 11,
+          interval: 1,
+          name: '近期倍数：近三年年均论文量 ÷ 2020–2022 年均（1.0 = 持平）',
+          nameLocation: 'middle',
+          nameGap: 32,
+          nameTextStyle: { color: '#5d6c71', fontSize: 11.5 },
+          axisLine: { lineStyle: { color: '#c7d2cf' } },
+          axisTick: { show: false },
+          splitLine: { lineStyle: { color: '#edf2f0' } },
+          axisLabel: { color: '#6f7e82', fontSize: 11, formatter: (v) => v === 0 ? '0' : v + '×' },
+        },
+        yAxis: {
+          type: 'category',
+          inverse: true,
+          data: rows.map(d => d.short),
+          axisLine: { show: false },
+          axisTick: { show: false },
+          axisLabel: { color: '#31474b', fontSize: 11.5, margin: 12 },
+        },
+        series: [{
+          type: 'bar',
+          barWidth: 12,
+          data: rows.map(d => ({
+            value: d.momentum,
+            itemStyle: { color: trendMeta(d).color, borderRadius: [0, 2, 2, 0] },
+          })),
+          label: { show: true, position: 'right', color: '#445a5e', fontSize: 10.5, formatter: (p) => fmtNum(p.value) + '×' },
+          markLine: {
+            symbol: 'none',
+            silent: true,
+            lineStyle: { color: '#7e908e', type: 'dashed', width: 1 },
+            label: { formatter: '1.0× 持平', color: '#52666a', fontSize: 10.5, position: 'insideEndTop' },
+            data: [{ xAxis: 1 }],
+          },
+        }],
+      };
+      momentumChart.setOption(option, true);
+    }
+    renderMomentum();
+
+    // ---------- 03 Tiers ----------
+    const TIER_IDS = ['N089', 'N022', 'N080', 'N002', 'N034', 'N019', 'N029', 'N075', 'N040', 'N078', 'N007', 'N003', 'N001', 'N042', 'N055', 'N010', 'N058', 'N092', 'N012', 'N013', 'N097'];
+    const tierChart = echarts.init(document.getElementById('tierChart'));
+    function renderTierChart() {
+      const rows = TIER_IDS.map(id => shortById[id]).filter(Boolean).sort((a, b) => b.t12_share - a.t12_share);
+      const tiers = [
+        { key: 't1', label: 'T1 顶刊 / 顶级领域刊', color: '#0b4f4c', text: '#ffffff' },
+        { key: 't2', label: 'T2 子刊 / 领域旗舰', color: '#2a8d81', text: '#ffffff' },
+        { key: 't3', label: 'T3 专科强刊', color: '#e1a33d', text: '#44300d' },
+        { key: 't4', label: '其他 / 广泛 OA', color: '#dde3e8', text: '#3e4b53' },
+      ];
+      const shares = rows.map(d => {
+        const n = Math.max(1, d.clean_n);
+        return { t1: +(d.t1 / n * 100).toFixed(1), t2: +(d.t2 / n * 100).toFixed(1), t3: +(d.t3 / n * 100).toFixed(1), t4: +(d.t4 / n * 100).toFixed(1) };
+      });
+      const series = tiers.map(t => ({
+        name: t.label,
+        type: 'bar',
+        stack: 'tier',
+        barWidth: 17,
+        itemStyle: { color: t.color },
+        emphasis: { focus: 'series' },
+        label: {
+          show: true,
+          position: 'inside',
+          color: t.text,
+          fontSize: 10.5,
+          fontWeight: 600,
+          formatter: (p) => p.value >= 9 ? p.value.toFixed(1) + '%' : '',
+        },
+        data: rows.map((d, i) => shares[i][t.key]),
+      }));
+      tierChart.setOption({
+        animationDuration: 500,
+        legend: { top: 2, left: 0, itemWidth: 10, itemHeight: 10, itemGap: 16, textStyle: { color: '#4f6266', fontSize: 11 } },
+        grid: { left: 190, right: 26, top: 48, bottom: 28, containLabel: false },
+        tooltip: {
+          trigger: 'axis',
+          axisPointer: { type: 'shadow' },
+          confine: true,
+          backgroundColor: '#ffffff', borderColor: '#cfdbd8', borderWidth: 1, textStyle: { color: '#1d3034', fontSize: 12 },
+          formatter: (ps) => {
+            const i = ps[0].dataIndex;
+            const d = rows[i];
+            return `<div style="min-width:230px">
+              <div style="font-weight:700;margin-bottom:4px;color:#163437">${d.short}</div>
+              <div style="color:#6b7a7e;font-size:11px;margin-bottom:7px">${d.name_cn} · ${fmtInt(d.clean_n)} 篇清理后文章</div>
+              ${tiers.map(t => `<div style="display:flex;justify-content:space-between;gap:18px;line-height:1.75">${dot(t.color)}<span style="flex:1">${t.label}</span><b>${shares[i][t.key].toFixed(1)}%</b></div>`).join('')}
+              <div style="margin-top:7px;color:#526469;font-size:11px">T1+T2 合计 <b>${d.t12_share.toFixed(1)}%</b> · 趋势：${d.trend}</div>
+            </div>`;
+          },
+        },
+        xAxis: {
+          type: 'value', max: 100, interval: 20,
+          axisLabel: { color: '#6f7e82', fontSize: 11, formatter: '{value}%' },
+          axisLine: { lineStyle: { color: '#c7d2cf' } }, axisTick: { show: false },
+          splitLine: { lineStyle: { color: '#edf2f0' } },
+        },
+        yAxis: {
+          type: 'category', inverse: true,
+          data: rows.map(d => `${d.short} · ${d.t12_share.toFixed(1)}%`),
+          axisLine: { show: false }, axisTick: { show: false },
+          axisLabel: { color: '#2e464a', fontSize: 11.5, margin: 10 },
+        },
+        series,
+      }, true);
+    }
+    renderTierChart();
+
+    // ---------- 04 Domain atlas ----------
+    const DOMAINS = [
+      { title: '运动障碍 · 痴呆 · 认知老化', note: 'PD、AD、HD 与老龄认知的多模态纵向队列。T1+T2 占比较高，同时 PPMI、NACC、ADNI 发文活跃、竞争较充分。', ids: ['N001','N002','N003','N004','N005','N006','N014','N015','N016','N017','N018','N019','N020','N041'] },
+      { title: '多发性硬化 · 神经免疫', note: 'MSBase 是代表性较高层级出口：37.7% 的清理后论文进入 T1+T2，近三年仍在加速增长；NARCOMS 则明显回落。', ids: ['N021','N022','N023'] },
+      { title: 'ALS / 运动神经元病', note: 'PRO-ACT 汇集历史临床试验；Project MinE 提供全基因组数据；Answer ALS、Target ALS 以多组学为主。现有题录量较少，部分平台名常不出现在标题或摘要中。', ids: ['N024','N025','N026','N027'] },
+      { title: '卒中 · TBI · 脑血管', note: '论文量达到百篇的候选中，GWTG-Stroke 的较高层级期刊占比最高（45.8%）；CENTER-TBI 为 25.0%，但近三年论文量已较 2020–2022 年高峰回落。', ids: ['N028','N029','N087','N088','N089','N093'] },
+      { title: '睡眠 · EEG · 脑发育 · 精神遗传', note: 'HCP、ABIDE、ABCD 的期刊层级与近三年增长都较突出；NSRR、TUH EEG、DANDI、OpenNeuro 的方法和工程产出常不进入 PubMed 摘要。', ids: ['N009','N030','N031','N032','N033','N034','N035','N036','N037','N040'] },
+      { title: '老龄 · 人群调查 · 全球负担', note: 'HRS、ELSA、SHARE、CHARLS、CLHLS、CFPS 等老龄调查近三年持续增长；NHANES、CHARLS 论文总量大，但较高层级期刊占比偏低。', ids: ['N012','N013','N042','N043','N044','N045','N046','N047','N048','N049','N050','N051','N052','N053','N054','N055','N056','N096','N097'] },
+      { title: '心脑代谢 · 生物样本库 · 组学', note: 'UK Biobank、ARIC、Framingham、MESA 兼具较高产出与较高期刊层级；WHI、EPIC、CHS 近三年已趋于平稳或回落。', ids: ['N007','N008','N074','N075','N076','N077','N078','N079','N080','N081','N082','N083','N084','N100'] },
+      { title: '肿瘤邻接 · 围术期', note: '论文体量很大，但标题含神经主题的仅约 6%–8%。可用于脑肿瘤、肿瘤治疗相关神经并发症或围术期神经结局等邻接方向。', ids: ['N090','N091','N092'] },
+      { title: '医保 · 电子病历 · 理赔 · 登记', note: 'CMS/Medicare、CPRD、VA CDW、Korea NHIS 的较高层级占比或增长较突出；Taiwan NHIRD、MarketScan、NCDB 体量大，但近三年有所回落。', ids: ['N057','N058','N059','N060','N061','N062','N063','N064','N065','N066','N067','N068','N069','N070','N071','N094','N095','N098','N099'], wide: true },
+      { title: '重症监护 · 通用数据与方法平台', note: 'MIMIC-IV、eICU 近三年快速增长，方法学竞争也很激烈；dbGaP、EGA 等受控总库的名称常只出现在方法部分。', ids: ['N010','N011','N038','N039','N072','N073','N085','N086'] },
+    ];
+    function renderDomains() {
+      const host = document.getElementById('domainGrid');
+      host.innerHTML = DOMAINS.map(dom => {
+        const sorted = [...dom.ids].sort((a, b) => (shortById[b]?.clean_n || 0) - (shortById[a]?.clean_n || 0));
+        return `<article class="domain-card ${dom.wide ? 'wide' : ''}">
+          <div class="domain-head"><h3>${dom.title}</h3><span class="domain-count">${dom.ids.length} 个候选</span></div>
+          <p class="domain-note">${dom.note}</p>
+          <div class="chips">${sorted.map(chipHtml).join('')}</div>
+        </article>`;
+      }).join('');
+    }
+    renderDomains();
+
+    // ---------- 05 Priority pools ----------
+    const PICKS = [
+      {
+        cls: 'pick-a', title: '优先考察 · 旗舰候选', badge: '16 个对象',
+        desc: '较高层级期刊占比较高，整体持续活跃或引用表现成熟。适合作为第一轮访问条件与数据适配的优先考察池，再按成本压缩范围。',
+        ids: ['N007','N003','N002','N001','N075','N074','N077','N022','N089','N042','N040','N059','N080','N078','N034','N098'], twoCol: true,
+      },
+      {
+        cls: 'pick-b', title: '成长型 · 第二梯队', badge: '16 个对象',
+        desc: '近三年增长较快或公开入口较友好，适合作为公开数据、差异化或方法学方向的后备池。',
+        ids: ['N008','N013','N096','N097','N043','N044','N045','N046','N079','N094','N033','N011','N018','N019','N020','N067'],
+      },
+      {
+        cls: 'pick-c', title: '体量大、竞争拥挤 · 谨慎进入', badge: '10 个对象',
+        desc: '体量很大或曾经高产的成熟平台，较高层级期刊占比偏低，或近年已经回落。进入前需要明确的数据、设计、方法或链接优势。',
+        ids: ['N012','N092','N091','N058','N071','N010','N070','N095','N055','N100'],
+      },
+    ];
+    function renderPriority() {
+      const host = document.getElementById('priorityLayout');
+      host.innerHTML = PICKS.map(p => {
+        const rows = p.ids.map(id => shortById[id]).filter(Boolean);
+        return `<article class="pick-card ${p.cls}">
+          <div class="pick-head"><h3>${p.title}</h3><span>${p.badge}</span></div>
+          <p class="pick-desc">${p.desc}</p>
+          <div class="pick-list ${p.twoCol ? 'two-col' : ''}">
+            ${rows.map(d => `<div class="pick-row" title="${d.name_cn} · ${trendMeta(d).label}${d.caveats ? ' · ' + d.caveats.split('；')[0] : ''}">
+              <div class="pick-name"><strong>${d.short}</strong><small>${fmtInt(d.clean_n)} 篇 · ${fmtNum(d.t12_share)}% T1+T2</small></div>
+              <div class="pick-metrics">${pillHtml(d)}<span>${d.momentum != null ? fmtNum(d.momentum) + '× 近期倍数' : '近期倍数 —'}</span></div>
+            </div>`).join('')}
+          </div>
+        </article>`;
+      }).join('');
+    }
+    renderPriority();
+
+    // ---------- 06 Table ----------
+    function initFilters() {
+      const groupSel = document.getElementById('groupFilter');
+      groupSel.innerHTML = `<option value="all">全部数据库组</option>` + Object.keys(GROUP_DEFS).map(k => `<option value="${k}">${GROUP_DEFS[k].label}</option>`).join('');
+      const trendSel = document.getElementById('trendFilter');
+      const trends = [
+        ['加速上升', '近三年较快增长'],
+        ['仍在上升', '近三年仍在增长'],
+        ['高位平台/持平', '相对平稳'],
+        ['降温', '回落'],
+        ['明显降温', '明显回落'],
+        ['命名量过低待核', '论文太少，待核实'],
+      ];
+      trendSel.innerHTML = `<option value="all">全部走势</option>` + trends.map(([value, label]) => `<option value="${value}">${label}</option>`).join('') + `<option value="proxy">机构或资助代理（不参与比较）</option>`;
+    }
+    const tableState = { q: '', group: 'all', trend: 'all', sort: 'clean_n' };
+    function filteredRows() {
+      const q = tableState.q.trim().toLowerCase();
+      let rows = DB.filter(d => {
+        if (tableState.group !== 'all' && d.group !== tableState.group) return false;
+        if (tableState.trend !== 'all') {
+          if (tableState.trend === 'proxy') { if (!d.proxy) return false; }
+          else if (d.trend !== tableState.trend || d.proxy) return false;
+        }
+        if (q) {
+          const hay = [d.id, d.short, d.name_cn, d.name_en, d.cluster, d.groupLabel, d.top_journal, d.caveats].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      const sort = tableState.sort;
+      rows.sort((a, b) => {
+        if (sort === 'id') return a.id.localeCompare(b.id);
+        if (sort === 'clean_n') return b.clean_n - a.clean_n || a.id.localeCompare(b.id);
+        if (sort === 't12_share') return b.t12_share - a.t12_share || b.clean_n - a.clean_n;
+        if (sort === 't3_share') return b.t3_share - a.t3_share || b.clean_n - a.clean_n;
+        if (sort === 'momentum') return (b.momentum ?? -1) - (a.momentum ?? -1) || b.clean_n - a.clean_n;
+        if (sort === 'old_cites') return (b.old_cites ?? -1) - (a.old_cites ?? -1) || b.clean_n - a.clean_n;
+        return 0;
+      });
+      return rows;
+    }
+    function renderTable() {
+      const rows = filteredRows();
+      const body = document.getElementById('tableBody');
+      const maxClean = Math.max(...DB.map(d => d.clean_n || 0));
+      document.getElementById('resultCount').textContent = `显示 ${rows.length} / 100 个候选`;
+      if (!rows.length) {
+        body.innerHTML = `<tr><td colspan="9" class="empty">没有匹配的数据库，请调整搜索词或筛选条件。</td></tr>`;
+        return;
+      }
+      body.innerHTML = rows.map(d => {
+        const g = GROUP_DEFS[d.group];
+        const m = trendMeta(d);
+        const width = Math.max(2, Math.sqrt(d.clean_n / maxClean) * 100);
+        const flags = [];
+        if (d.proxy) flags.push('<span class="flag warn">代理不可比</span>');
+        if (d.corrected) flags.push('<span class="flag">校正</span>');
+        if (['usable_but_platform_name_undercount', 'usable_but_methods_platform_undercount', 'usable_but_name_visibility_undercount'].includes(d.metric_status)) flags.push('<span class="flag">名称低估</span>');
+        const cite = d.old_cites != null ? fmtCite(d.old_cites) : '—';
+        const titleNote = d.caveats ? ` title="${d.caveats.replace(/"/g, '')}"` : '';
+        return `<tr${titleNote}>
+          <td><div class="db-name"><strong>${d.short}${flags.join('')}</strong><span>${d.id} · ${d.name_cn}</span></div></td>
+          <td class="group-cell">${dot(g.color)}${g.label}</td>
+          <td class="num"><span class="vol-num">${fmtInt(d.clean_n)}</span><div class="vol-track" aria-hidden="true"><div class="vol-fill" style="width:${width.toFixed(1)}%"></div></div></td>
+          <td class="num"><span class="high-num">${fmtNum(d.t12_share)}%</span></td>
+          <td class="num">${fmtNum(d.t3_share)}%</td>
+          <td class="num">${d.momentum != null ? fmtNum(d.momentum) + '×' : '—'}</td>
+          <td>${pillHtml(d)}</td>
+          <td class="num">${cite}</td>
+          <td>${d.top_journal}</td>
+        </tr>`;
+      }).join('');
+    }
+    initFilters();
+    document.getElementById('searchInput').addEventListener('input', (e) => { tableState.q = e.target.value; renderTable(); });
+    document.getElementById('groupFilter').addEventListener('change', (e) => { tableState.group = e.target.value; renderTable(); });
+    document.getElementById('trendFilter').addEventListener('change', (e) => { tableState.trend = e.target.value; renderTable(); });
+    document.getElementById('sortSelect').addEventListener('change', (e) => { tableState.sort = e.target.value; renderTable(); });
+    renderTable();
+
+    // Click any domain chip to filter the table.
+    document.addEventListener('click', (e) => {
+      const chip = e.target.closest('.db-chip');
+      if (!chip) return;
+      const id = chip.dataset.id;
+      document.getElementById('searchInput').value = id;
+      document.getElementById('groupFilter').value = 'all';
+      document.getElementById('trendFilter').value = 'all';
+      tableState.q = id; tableState.group = 'all'; tableState.trend = 'all';
+      renderTable();
+      document.getElementById('tableSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    window.addEventListener('resize', () => {
+      scatterChart.resize();
+      momentumChart.resize();
+      tierChart.resize();
+    });
+  </script>
+</body>
+</html>

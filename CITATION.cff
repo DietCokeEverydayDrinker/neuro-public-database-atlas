@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "请引用本数据集与软件仓库；底层论文、期刊和数据库来源也请按其规范引用。"
+type: software
+title: "神经病学方向公共数据库发表生态地图 / Neuro Public Database Atlas"
+abstract: "A reproducible, open publication-ecology map of 100 public databases, registries, cohorts, EHR/claims resources and platforms relevant to neurology and adjacent fields. Snapshot date: 2026-12-28."
+authors:
+  - family-names: Li
+    given-names: Xiuyuan
+    alias: DietCokeEverydayDrinker
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/DietCokeEverydayDrinker/neuro-public-database-atlas"
+url: "https://dietcokeeverydaydrinker.github.io/neuro-public-database-atlas/"
+keywords:
+  - neurology
+  - public databases
+  - bibliometrics
+  - open data
+  - publication ecology
+  - research infrastructure
