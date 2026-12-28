@@ -117,6 +117,7 @@ neuro-public-database-atlas/
 │   └── README.md                    # 字段字典
 ├── docs/
 │   ├── METHODS_AND_LIMITATIONS.md   # 更详细的方法、校正与限制
+│   ├── PRIOR_WORK_AND_POSITIONING.md # 已有整理、先例边界与项目定位
 │   └── CONTRIBUTING.md              # 如何纠错、补充候选或复现构建
 ├── analysis/publication_ecology_20261228/
 │   ├── run_europepmc_profiles.js
@@ -129,6 +130,8 @@ neuro-public-database-atlas/
 │   ├── cache_epmc/                  # 100 个 gzip 公开题录精简缓存
 │   ├── cache_pubmed/
 │   └── ...                          # 规则、校正、指标与探索日志
+├── analysis/landscape_prior_work_20261228/
+│   └── prior_work_records_20261228.json # 人工核验的数据库整理与文献计量先例
 ├── package.json
 ├── LICENSE                          # 软件与代码：MIT
 ├── DATA_LICENSE.md                  # 数据、文档与图形：CC BY 4.0
@@ -157,6 +160,12 @@ node analysis/publication_ecology_20261228/build_visual_report.js
 原始计数脚本会访问 PubMed、Europe PMC 或 OpenAlex。再次运行前请阅读各平台当前的服务条款、速率限制与引用要求，并保留自己的缓存快照。数据库访问方式、费用、周期和 AI/云条款随时间变化；本仓库记录的是 **2026-12-28** 的公开资料快照，不构成法律、伦理、隐私或数据访问授权意见。
 
 更详细的口径、误命中校正、限制与贡献方式见 [`docs/METHODS_AND_LIMITATIONS.md`](docs/METHODS_AND_LIMITATIONS.md) 和 [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md)。
+
+## 与已有整理工作的关系
+
+神经病学相关数据库的系统整理已有丰富先例。例如，2025 年的 **Dementia Data Landscape 1. Cohorts** 识别了 883 个痴呆相关队列，并报告在线工具、元数据框架、数据可及性和年度发文趋势；痴呆、多发性硬化、卒中、儿童癫痫与功能神经外科、帕金森病、ALS 等方向也各有登记库或队列综述，脑影像和多组学资源另有模态目录。单个或多个数据库的文献计量研究同样成熟，覆盖 GPRD、SEER、台湾全民健保、MIMIC、All of Us 等。
+
+本项目的增量在跨方向、跨资源类型的统一比较与开放实现：把神经病学多个亚方向及邻近资源放在同一观察窗，并列展示逐个资源的发文规模、期刊层级、近期动量、成熟引用与可复算题录缓存。它属于发表生态的广度初筛工具，不能替代病种登记库综述、官方数据字典或机构内部尽调，也不应被表述为“全球首个”或“此前无人做过”。完整证据、先例边界与建议措辞见 [`docs/PRIOR_WORK_AND_POSITIONING.md`](docs/PRIOR_WORK_AND_POSITIONING.md)，人工核验题录见 [`analysis/landscape_prior_work_20261228/prior_work_records_20261228.json`](analysis/landscape_prior_work_20261228/prior_work_records_20261228.json)。
 
 ## 引用
 

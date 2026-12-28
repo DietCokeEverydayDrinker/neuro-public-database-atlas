@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "compiled_on": "2026-12-28",
+  "status": "rapid_prior_work_scan_not_systematic_review",
+  "purpose": "记录数据库整理与文献计量的代表性先例，限定本项目的新意表述；本文件是人工筛选的核验摘录，不是完整检索结果集。",
+  "sources": [
+    {
+      "name": "Europe PMC REST API",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "use": "核验 PMID、题名、期刊、年份、DOI、摘要与开放获取标识"
+    },
+    {
+      "name": "Europe PMC full-text XML",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12635862/fullTextXML",
+      "use": "核对 Dementia Data Landscape 1 的方法、结果和工具描述"
+    },
+    {
+      "name": "re3data.org",
+      "url": "https://www.re3data.org/",
+      "use": "核对跨学科研究数据仓储目录的定位"
+    },
+    {
+      "name": "FAIRsharing",
+      "url": "https://fairsharing.org/",
+      "use": "核对跨学科数据库、标准与政策目录的官方入口"
+    }
+  ],
+  "records": [
+    {
+      "id": "PW001",
+      "group": "neurology_data_landscape",
+      "pmid": "41268793",
+      "pmcid": "PMC12635862",
+      "doi": "10.1002/alz.70901",
+      "title": "Dementia Data Landscape 1. Cohorts.",
+      "journal": "Alzheimer's & Dementia",
+      "year": 2025,
+      "verified_evidence": "摘要与开放全文",
+      "note": "从 4,596 篇论文和 11 个国际平台识别 883 个痴呆相关队列（558 个人群队列、325 个临床队列）；17 个 C-Surv 主题；在线工具当时列出 46 个研究登记、883 个队列和 9,687 项临床试验；文章报告 1970–2024 年年度发文增长。"
+    },
+    {
+      "id": "PW002",
+      "group": "neurology_data_landscape",
+      "pmid": "33344750",
+      "pmcid": "PMC7744022",
+      "doi": "10.1002/trc2.12102",
+      "title": "Evaluating the Alzheimer's disease data landscape.",
+      "journal": "Alzheimer's & Dementia: Translational Research & Clinical Interventions",
+      "year": 2020,
+      "verified_evidence": "摘要",
+      "note": "直接检查 9 个主要阿尔茨海默病临床队列的患者级数据，比较模态、族裔多样性、生物标志物与纵向数据；提供 ADataViewer 网页应用。"
+    },
+    {
+      "id": "PW003",
+      "group": "neurology_registry_review",
+      "pmid": "41311279",
+      "pmcid": "PMC12661121",
+      "doi": "10.1002/alz.70938",
+      "title": "A scoping review of population-based dementia registries: advancing research, care, and policy.",
+      "journal": "Alzheimer's & Dementia",
+      "year": 2025,
+      "verified_evidence": "摘要",
+      "note": "检索至 2023 年 12 月，在 OECD 国家识别 21 个人群为基础痴呆登记库，归纳结构、范围、研究主题和政策用途。"
+    },
+    {
+      "id": "PW004",
+      "group": "neurology_registry_review",
+      "pmid": "28576507",
+      "pmcid": "PMC6872163",
+      "doi": "10.1016/j.jalz.2017.04.005",
+      "title": "Dementia registries around the globe and their applications: A systematic review.",
+      "journal": "Alzheimer's & Dementia",
+      "year": 2017,
+      "verified_evidence": "摘要",
+      "note": "识别 1986–2016 年间国际、国家和地方层面的 31 个痴呆登记库，归纳研究、流行病学、医疗质量与政策应用。"
+    },
+    {
+      "id": "PW005",
+      "group": "neurology_registry_review",
+      "pmid": "35661909",
+      "doi": "10.1016/j.msard.2022.103928",
+      "title": "Global assessment of characteristics of multiple sclerosis registries; A systematic review.",
+      "journal": "Multiple Sclerosis and Related Disorders",
+      "year": 2022,
+      "verified_evidence": "摘要",
+      "note": "最终纳入 26 篇文章，比较 12 个国家的 14 个多发性硬化登记库，涵盖目标、数据采集、筹资、质量控制和治理。"
+    },
+    {
+      "id": "PW006",
+      "group": "neurology_registry_review",
+      "pmid": "26763018",
+      "doi": "10.1177/1747493015607523",
+      "title": "National stroke registries for monitoring and improving the quality of hospital care: A systematic review.",
+      "journal": "International Journal of Stroke",
+      "year": 2016,
+      "verified_evidence": "摘要",
+      "note": "316 篇文献对应 26 个国家的 28 个国家卒中登记库；总结质量监测、变量、筹资、资源、知情同意与数据链接。"
+    },
+    {
+      "id": "PW007",
+      "group": "neurology_registry_review",
+      "pmid": "39835448",
+      "pmcid": "PMC11752151",
+      "doi": "10.1177/23969873241311821",
+      "title": "A systematic review of current national hospital-based stroke registries monitoring access to evidence-based care and patient outcomes.",
+      "journal": "European Stroke Journal",
+      "year": 2025,
+      "verified_evidence": "摘要",
+      "note": "检索至 2024 年 2 月，识别 31 个国家的 37 个国家医院卒中登记或审计，其中 16 个见于 2016 年综述、21 个为新识别；比较变量、方法、筹资、治理与数据链接。"
+    },
+    {
+      "id": "PW008",
+      "group": "neurology_data_landscape",
+      "pmid": "42962238",
+      "doi": "10.3171/2026.5.peds26170",
+      "title": "Databases, registries, and consortia for pediatric epilepsy and functional neurosurgery: a scoping review from the AANS/CNS Pediatric Section Epilepsy and Functional Research Interest Group.",
+      "journal": "Journal of Neurosurgery: Pediatrics",
+      "year": 2026,
+      "verified_evidence": "摘要",
+      "note": "识别 56 个国家的 118 个相关登记库或数据系统，覆盖专病、其他疾病、链接基础设施以及保险或卫生系统数据库；作者呼吁建设持续更新的开放全球登记目录。"
+    },
+    {
+      "id": "PW009",
+      "group": "neurology_registry_review",
+      "pmid": "28582871",
+      "doi": "10.3233/jpd-171100",
+      "title": "Global, Yet Incomplete Overview of Cohort Studies in Parkinson's disease.",
+      "journal": "Journal of Parkinson's Disease",
+      "year": 2017,
+      "verified_evidence": "摘要",
+      "note": "结构化调查结合文献检索梳理 44 个帕金森病临床观察队列，共 14,666 名参与者，比较随访与运动、认知、睡眠、影像、生物样本等评估；建议建设开放检索平台。"
+    },
+    {
+      "id": "PW010",
+      "group": "neurology_registry_review",
+      "pmid": "34229610",
+      "pmcid": "PMC8259351",
+      "doi": "10.1186/s12883-021-02298-2",
+      "title": "National registry for amyotrophic lateral sclerosis: a systematic review for structuring population registries of motor neuron diseases.",
+      "journal": "BMC Neurology",
+      "year": 2021,
+      "verified_evidence": "摘要",
+      "note": "从四个主要数据库的 2,850 条记录筛选 15 篇，最终纳入 6 项研究，归纳美洲、欧洲和大洋洲的肌萎缩侧索硬化人口登记经验。"
+    },
+    {
+      "id": "PW011",
+      "group": "neurology_modality_landscape",
+      "pmid": "42496021",
+      "pmcid": "PMC13397866",
+      "doi": "10.1111/ene.70672",
+      "title": "Accelerating Research on Brain Aging: Enabling Brain Imaging Data Sharing in the Open Science Landscape.",
+      "journal": "European Journal of Neurology",
+      "year": 2026,
+      "verified_evidence": "摘要",
+      "note": "综述神经退行性疾病研究中脑影像共享现状，讨论预注册、协调、存储标准、法律框架与研究激励。"
+    },
+    {
+      "id": "PW012",
+      "group": "neurology_modality_landscape",
+      "pmid": "33969380",
+      "pmcid": "PMC8287916",
+      "doi": "10.1093/bfgp/elab024",
+      "title": "Review of multi-omics data resources and integrative analysis for human brain disorders.",
+      "journal": "Briefings in Functional Genomics",
+      "year": 2021,
+      "verified_evidence": "摘要",
+      "note": "汇总健康脑及精神、神经疾病的多组学资源，包括单细胞、单核和空间组学，并综述整合方法。"
+    },
+    {
+      "id": "PW013",
+      "group": "resource_bibliometrics",
+      "pmid": "21731733",
+      "doi": "10.1371/journal.pone.0021404",
+      "title": "Academic impact of a public electronic health database: bibliometric analysis of studies using the general practice research database.",
+      "journal": "PLoS One",
+      "year": 2011,
+      "verified_evidence": "摘要",
+      "note": "英国 GPRD 在 Web of Science 中 1995–2009 年的 749 篇研究，涉及 193 种期刊、58 个领域；分析产出、被引、作者集中度和国际合作。"
+    },
+    {
+      "id": "PW014",
+      "group": "resource_bibliometrics",
+      "pmid": "27729352",
+      "pmcid": "PMC5073525",
+      "doi": "10.1136/bmjopen-2016-012785",
+      "title": "Evolution of primary care databases in UK: a scientometric analysis of research output.",
+      "journal": "BMJ Open",
+      "year": 2016,
+      "verified_evidence": "摘要",
+      "note": "将英国 CPRD、THIN、QResearch 三个初级保健电子病历数据库合并考察，分析 Scopus 中 1,891 篇文章的产出增长、期刊、引用、国家、机构、主题、作者及合作网络。"
+    },
+    {
+      "id": "PW015",
+      "group": "resource_bibliometrics",
+      "pmid": "32543443",
+      "pmcid": "PMC7327589",
+      "doi": "10.2196/18457",
+      "title": "Two Decades of Research Using Taiwan's National Health Insurance Claims Data: Bibliometric and Text Mining Analysis on PubMed.",
+      "journal": "Journal of Medical Internet Research",
+      "year": 2020,
+      "verified_evidence": "摘要",
+      "note": "PubMed 中 1996–2017 年的 4,473 篇台湾全民健保理赔数据文章；记录增长、平台期、期刊、主题、研究类型和开放获取大刊现象，卒中与痴呆为热门主题。"
+    },
+    {
+      "id": "PW016",
+      "group": "resource_bibliometrics",
+      "pmid": "34139929",
+      "doi": "10.1080/17453674.2021.1937459",
+      "title": "The rise of registry-based research: a bibliometric analysis.",
+      "journal": "Acta Orthopaedica",
+      "year": 2021,
+      "verified_evidence": "摘要",
+      "note": "Scopus 中 1991–2020 年的 3,933 篇关节置换登记相关文章，分析发文量、期刊、国家、增长率、合作网络与近十年高被引文章。"
+    },
+    {
+      "id": "PW017",
+      "group": "resource_bibliometrics",
+      "pmid": "40090935",
+      "doi": "10.1097/jcma.0000000000001227",
+      "title": "Cancer publications using real-world data from the Taiwan National Health Insurance Research Database: Conceptual framework and bibliometric analysis.",
+      "journal": "Journal of the Chinese Medical Association",
+      "year": 2025,
+      "verified_evidence": "摘要",
+      "note": "分析 2006–2022 年的 1,232 篇癌症论文，结合疾病与研究方法维度，描述研究设计、统计方法和主题的分布与趋势。"
+    },
+    {
+      "id": "PW018",
+      "group": "resource_bibliometrics",
+      "pmid": "33200992",
+      "doi": "10.2196/21931",
+      "title": "Analysis of the Trends in Publications on Clinical Cancer Research in Mainland China from the Surveillance, Epidemiology, and End Results (SEER) Database: Bibliometric Study.",
+      "journal": "JMIR Medical Informatics",
+      "year": 2020,
+      "verified_evidence": "摘要",
+      "note": "分析截至 2020 年 8 月的 1,566 篇中国大陆 SEER 相关论文，报告增长、主题、地区、机构、267 种期刊和 JCR 分区占比。"
+    },
+    {
+      "id": "PW019",
+      "group": "resource_bibliometrics",
+      "pmid": "40580617",
+      "doi": "10.1016/j.compbiomed.2025.110670",
+      "title": "Data-driven trends in critical care informatics: a bibliometric analysis of global collaborations using the MIMIC database (2004-2024).",
+      "journal": "Computers in Biology and Medicine",
+      "year": 2025,
+      "verified_evidence": "摘要",
+      "note": "分析 Web of Science 中 2,769 篇 MIMIC 相关论文，报告年均增长、主要期刊、篇均被引、国家、机构、国际合作、主题聚类和关键词演化。"
+    },
+    {
+      "id": "PW020",
+      "group": "resource_bibliometrics",
+      "pmid": "42889797",
+      "doi": "10.5195/jmla.2026.2346",
+      "title": "The All of Us dataset in scientific research: a bibliometric study of its utilization through 2024.",
+      "journal": "Journal of the Medical Library Association",
+      "year": 2026,
+      "verified_evidence": "摘要",
+      "note": "从 All of Us 官方出版物目录收集 561 条，最终分析 Web of Science 中截至 2024 年的 475 篇，报告增长、211 种期刊、作者、合作网络、主题和发表政策合规。"
+    },
+    {
+      "id": "PW021",
+      "group": "resource_bibliometrics",
+      "pmid": "29334349",
+      "doi": "10.14236/jhi.v24i4.949",
+      "title": "Research Outputs of England's Hospital Episode Statistics (HES) Database: Bibliometric Analysis.",
+      "journal": "Journal of Innovation in Health Informatics",
+      "year": 2017,
+      "verified_evidence": "摘要",
+      "note": "PubMed 中 1996–2014 年的 520 篇 HES 数据库研究，覆盖 44 个专科领域，报告年度产出增长。"
+    }
+  ],
+  "non_journal_directories": [
+    {
+      "name": "re3data.org",
+      "url": "https://www.re3data.org/",
+      "scope": "跨学科研究数据仓储登记目录",
+      "limitation": "以仓储条目为主，不提供跨神经病学资源的期刊层级和发表趋势比较"
+    },
+    {
+      "name": "FAIRsharing",
+      "url": "https://fairsharing.org/",
+      "scope": "数据库、标准、政策等 FAIR 资源的跨学科目录",
+      "limitation": "以资源、标准与政策条目为主，不提供本项目式发表生态画像"
+    }
+  ]
+}
